@@ -1,0 +1,204 @@
+property,count,label
+P373,48,Commons category
+P625,41,coordinate location
+P131,42,located in the administrative territorial entity
+P31,48,instance of
+P1566,10,GeoNames ID
+P1004,5,MusicBrainz place ID
+P18,41,image
+P17,43,country
+P276,4,location
+P2013,1,Facebook username
+P646,17,Freebase ID
+P571,17,inception
+P137,5,operator
+P402,1,OpenStreetMap relation ID
+P641,2,sport
+P30,3,continent
+P2044,5,elevation above sea level
+P4552,3,mountain range
+P443,1,pronunciation audio
+P2671,20,Google Knowledge Graph ID
+P11693,2,OpenStreetMap node ID
+P10016,1,Refuges.info ID
+P9417,1,Camptocamp ID
+P2326,5,GNS Unique Feature ID
+P1766,2,place name sign
+P3109,3,Peakbagger mountain ID
+P9568,1,PeakVisor peak ID
+P8933,1,category for the view from the item
+P6807,1,Racing-Reference track ID
+P3311,3,image of design plans
+P301,5,category's main topic
+P1435,14,heritage designation
+P4372,1,iPatrimônio ID
+P5500,1,IPHAN ID
+P2049,2,width
+P2043,2,length
+P2046,5,area
+P149,9,architectural style
+P3749,1,Google Maps Customer ID
+P973,2,described at URL
+P6375,7,street address
+P1619,5,date of official opening
+P5775,3,image of interior
+P4839,1,Wolfram Language entity code
+P455,2,Emporis building ID
+P669,2,located on street
+P214,11,VIAF cluster ID
+P4619,1,National Library of Brazil ID
+P2163,1,FAST ID
+P8189,5,National Library of Israel J9U ID
+P244,6,Library of Congress authority ID
+P856,13,official website
+P3134,2,TripAdvisor ID
+P1343,4,described by source
+P5008,3,on focus list of Wikimedia project
+P1968,1,Foursquare City Guide venue ID
+P127,3,owned by
+P1083,1,maximum capacity
+P466,2,occupant
+P12591,1,Theatrical Index theatre ID
+P2388,1,position held by head of the organization
+P2002,1,X (Twitter) username
+P281,4,postal code
+P461,1,opposite of
+P4127,1,EmbassyPages.com ID
+P269,2,IdRef ID
+P271,1,NACSIS-CAT author ID
+P213,1,ISNI
+P349,2,NDL Authority ID
+P409,1,Libraries Australia ID
+P949,1,National Library of Israel ID (old)
+P1001,1,applies to jurisdiction
+P1382,2,partially coincident with
+P11496,1,CiNii Research ID
+P5817,1,state of use
+P140,7,religion or worldview
+P708,6,diocese
+P186,3,made from material
+P3501,2,Christian liturgical rite
+P935,2,Commons gallery
+P1705,3,native label
+P808,2,Asset of cultural interest code
+P13567,1,Patrimonio Galego ID
+P3173,1,offers view on
+P2660,2,topographic prominence
+P590,1,GNIS Feature ID
+P1667,1,Getty Thesaurus of Geographic Names ID
+P3309,1,SummitPost ID
+P3513,1,peakware mountain ID
+P3907,1,LoJ peak ID
+P3018,1,located in protected area
+P8246,1,Natural Atlas ID
+P1586,1,Catalan object of cultural interest ID
+P1600,1,Inventari del Patrimoni Arquitectònic de Catalunya code
+P10689,5,OpenStreetMap way ID
+P12802,1,poblesdecatalunya.cat ID
+P138,7,named after
+P1216,1,National Heritage List for England number
+P84,4,architect
+P825,3,dedicated to
+P7959,2,historic county
+P613,1,OS grid reference
+P12485,1,British Listed Buildings ID
+P7938,1,associated electoral district
+P227,3,GND ID
+P5383,3,archINFORM project ID
+P7561,4,category for the interior of the item
+P8596,2,category for the exterior of the item
+P361,4,part of
+P417,2,patron saint
+P762,1,Czech cultural heritage ID
+P4075,1,Czech Monument Catalogue Number
+P1448,5,official name
+P691,4,NL CR AUT ID
+P112,1,founded by
+P8988,3,Mapy.com ID
+P9668,1,cirkev.cz Catholic services ID
+P5607,3,located in the religious territorial entity
+P10254,1,associated cadastral district
+P477,1,Canadian Register of Historic Places ID
+P2526,1,National Historic Sites of Canada ID
+P821,1,CGNDB unique ID
+P5395,1,Canadian Encyclopedia article ID
+P268,1,Bibliothèque nationale de France ID
+P380,1,Mérimée ID
+P611,1,religious order
+P159,1,headquarters location
+P1174,1,visitors per year
+P10864,1,Bibale ID
+P9176,1,Occitanie Inventory ID
+P13591,1,‎Yale LUX ID
+P5611,1,BeWeb church ID
+P2186,1,Wiki Loves Monuments ID
+P4133,1,Tourer.it ID
+P5288,1,StadiumDB ID
+P765,1,surface played on
+P10046,1,Apple Maps ID
+P2788,1,Czech neighbourhood ID code
+P1082,1,population
+P1249,1,time of earliest written record
+P4080,1,number of houses
+P8168,1,FactGrid item ID
+P1305,1,CTBUH Skyscraper Center building ID
+P6082,1,NYC Building Identification Number (BIN)
+P1101,1,floors above ground
+P4273,1,New York City Landmarks Preservation Commission ID
+P4535,1,EUTA theatre ID
+P5652,1,Carthalia ID
+P8432,1,Österreichisches Musiklexikon Online ID
+P8999,1,Lexikon zum Literatur- und Kulturbetrieb im Österreich der Zwischenkriegszeit ID
+P8974,1,SAPA ID
+P9964,2,Kalliope-Verbund (GND) ID
+P7842,1,Vienna History Wiki ID
+P677,1,ÚSOP code
+P814,2,IUCN protected areas category
+P809,2,WDPA ID
+P4762,2,Common Database on Designated Areas ID
+P126,2,maintained by
+P576,1,"dissolved, abolished or demolished date"
+P6482,1,"Image Archive, Herder Institute"
+P4115,1,INSPIRE ID
+P902,1,HDS ID
+P12823,1,Burgenwelt ID
+P12884,1,Alle Burgen ID
+P11729,1,Kulturenvanteri monument ID
+P9957,2,museum-digital place ID
+P3225,1,Corporate Number (Japan)
+P1814,1,name in kana
+P3616,1,Vision of Britain place ID
+P3615,1,Vision of Britain unit ID
+P3120,1,TOID
+P4800,1,EUAP ID
+P3810,1,Parks.it ID
+P7212,1,LyricsTranslate ID
+P1407,1,MusicBrainz series ID
+P355,1,child organization/unit
+P8313,1,Lex ID
+P884,1,State Water Register Code (Russia)
+P4511,1,vertical depth
+P201,1,outflows
+P8826,1,edition humboldt digital ID
+P4291,1,panoramic view
+P8592,1,aerial view
+P3451,1,nighttime view
+P5252,1,winter view
+P1397,1,State Catalogue of Geographical Names (Russia) ID
+P758,1,Kulturminne ID
+P1030,1,light characteristic
+P2980,1,ARLHS lighthouse ID
+P3562,1,Admiralty number
+P3563,1,NGA lighthouse ID
+P206,1,located in or next to body of water
+P2923,1,focal height
+P2048,1,height
+P4055,1,Norwegian List of Lights ID
+P1850,1,SSR place name number
+P729,1,service entry
+P2929,1,lighthouse range
+P793,1,significant event
+P4342,1,Store norske leksikon (Great Norwegian Encyclopedia) ID
+P1419,1,shape
+P462,1,color
+P5422,1,has pattern
