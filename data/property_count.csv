@@ -1,0 +1,2128 @@
+property,count,label
+P373,17500,Commons category
+P625,15836,coordinate location
+P131,15091,located in the administrative territorial entity
+P31,17497,instance of
+P1566,3516,GeoNames ID
+P1004,373,MusicBrainz place ID
+P18,15452,image
+P17,16038,country
+P276,3014,location
+P2013,578,Facebook username
+P646,8301,Freebase ID
+P571,6303,inception
+P137,907,operator
+P402,958,OpenStreetMap relation ID
+P641,284,sport
+P30,478,continent
+P2044,2133,elevation above sea level
+P4552,939,mountain range
+P443,164,pronunciation audio
+P2671,5884,Google Knowledge Graph ID
+P11693,1734,OpenStreetMap node ID
+P10016,8,Refuges.info ID
+P9417,20,Camptocamp ID
+P2326,1589,GNS Unique Feature ID
+P1766,126,place name sign
+P3109,233,Peakbagger mountain ID
+P9568,27,PeakVisor peak ID
+P8933,273,category for the view from the item
+P6807,15,Racing-Reference track ID
+P3311,145,image of design plans
+P301,1388,category's main topic
+P1435,6813,heritage designation
+P4372,29,iPatrimônio ID
+P5500,16,IPHAN ID
+P2049,342,width
+P2043,785,length
+P2046,1413,area
+P149,2819,architectural style
+P3749,498,Google Maps Customer ID
+P973,541,described at URL
+P6375,3122,street address
+P1619,1488,date of official opening
+P5775,914,image of interior
+P4839,443,Wolfram Language entity code
+P455,179,Emporis building ID
+P669,831,located on street
+P214,3091,VIAF cluster ID
+P4619,4,National Library of Brazil ID
+P2163,103,FAST ID
+P8189,903,National Library of Israel J9U ID
+P244,1665,Library of Congress authority ID
+P856,4216,official website
+P3134,900,TripAdvisor ID
+P1343,902,described by source
+P5008,930,on focus list of Wikimedia project
+P1968,116,Foursquare City Guide venue ID
+P127,1052,owned by
+P1083,395,maximum capacity
+P466,613,occupant
+P12591,3,Theatrical Index theatre ID
+P2388,64,position held by head of the organization
+P2002,459,X (Twitter) username
+P281,1303,postal code
+P461,62,opposite of
+P4127,16,EmbassyPages.com ID
+P269,382,IdRef ID
+P271,116,NACSIS-CAT author ID
+P213,421,ISNI
+P349,167,NDL Authority ID
+P409,44,Libraries Australia ID
+P949,73,National Library of Israel ID (old)
+P1001,101,applies to jurisdiction
+P1382,25,partially coincident with
+P11496,120,CiNii Research ID
+P5817,198,state of use
+P935,152,Commons gallery
+P1705,950,native label
+P808,212,Asset of cultural interest code
+P13567,8,Patrimonio Galego ID
+P3173,22,offers view on
+P2660,379,topographic prominence
+P590,602,GNIS Feature ID
+P1667,279,Getty Thesaurus of Geographic Names ID
+P3309,58,SummitPost ID
+P3513,117,peakware mountain ID
+P3907,39,LoJ peak ID
+P3018,479,located in protected area
+P8246,80,Natural Atlas ID
+P138,1917,named after
+P186,888,made from material
+P1216,714,National Heritage List for England number
+P84,1895,architect
+P825,1098,dedicated to
+P7959,1718,historic county
+P613,908,OS grid reference
+P12485,813,British Listed Buildings ID
+P7938,704,associated electoral district
+P361,1852,part of
+P417,165,patron saint
+P708,1674,diocese
+P762,91,Czech cultural heritage ID
+P140,1807,religion or worldview
+P4075,96,Czech Monument Catalogue Number
+P1448,571,official name
+P5383,1139,archINFORM project ID
+P691,346,NL CR AUT ID
+P112,268,founded by
+P8988,227,Mapy.com ID
+P7561,764,category for the interior of the item
+P9668,50,cirkev.cz Catholic services ID
+P5607,440,located in the religious territorial entity
+P10254,89,associated cadastral district
+P477,76,Canadian Register of Historic Places ID
+P2526,45,National Historic Sites of Canada ID
+P821,153,CGNDB unique ID
+P5395,21,Canadian Encyclopedia article ID
+P10689,2392,OpenStreetMap way ID
+P268,202,Bibliothèque nationale de France ID
+P380,217,Mérimée ID
+P611,91,religious order
+P159,250,headquarters location
+P1174,230,visitors per year
+P8596,123,category for the exterior of the item
+P10864,32,Bibale ID
+P9176,2,Occitanie Inventory ID
+P13591,945,‎Yale LUX ID
+P5288,98,StadiumDB ID
+P765,45,surface played on
+P10046,32,Apple Maps ID
+P1305,270,CTBUH Skyscraper Center building ID
+P6082,7,NYC Building Identification Number (BIN)
+P1101,365,floors above ground
+P4273,38,New York City Landmarks Preservation Commission ID
+P227,1162,GND ID
+P4535,68,EUTA theatre ID
+P5652,113,Carthalia ID
+P8432,1,Österreichisches Musiklexikon Online ID
+P8999,1,Lexikon zum Literatur- und Kulturbetrieb im Österreich der Zwischenkriegszeit ID
+P8974,22,SAPA ID
+P9964,61,Kalliope-Verbund (GND) ID
+P7842,14,Vienna History Wiki ID
+P576,212,"dissolved, abolished or demolished date"
+P6482,65,"Image Archive, Herder Institute"
+P3501,235,Christian liturgical rite
+P4115,130,INSPIRE ID
+P902,54,HDS ID
+P12823,219,Burgenwelt ID
+P12884,193,Alle Burgen ID
+P11729,591,Kulturenvanteri monument ID
+P9957,224,museum-digital place ID
+P3225,196,Corporate Number (Japan)
+P1814,151,name in kana
+P3616,64,Vision of Britain place ID
+P3615,10,Vision of Britain unit ID
+P3120,324,TOID
+P814,501,IUCN protected areas category
+P809,415,WDPA ID
+P4800,25,EUAP ID
+P3810,21,Parks.it ID
+P126,286,maintained by
+P4762,191,Common Database on Designated Areas ID
+P7212,1,LyricsTranslate ID
+P1407,5,MusicBrainz series ID
+P355,28,child organization/unit
+P8313,190,Lex ID
+P884,16,State Water Register Code (Russia)
+P4511,135,vertical depth
+P201,202,outflows
+P8826,10,edition humboldt digital ID
+P4291,106,panoramic view
+P8592,213,aerial view
+P3451,301,nighttime view
+P5252,146,winter view
+P1397,18,State Catalogue of Geographical Names (Russia) ID
+P2980,240,ARLHS lighthouse ID
+P3562,201,Admiralty number
+P3563,150,NGA lighthouse ID
+P3728,20,New Zealand Heritage List number
+P3601,127,MarineTraffic Lighthouse ID
+P1030,221,light characteristic
+P2923,203,focal height
+P2929,177,lighthouse range
+P3223,66,Online List of Lights ID
+P206,673,located in or next to body of water
+P1889,486,different from
+P2048,686,height
+P793,622,significant event
+P618,62,source of energy
+P1419,19,shape
+P462,45,color
+P4173,89,Instagram location ID
+P3426,8,ArbetSam ID
+P7772,662,Atlas Obscura ID
+P7548,54,UK Lakes Portal ID
+P10051,26,Standing Waters Database ID
+P12749,239,SNARC ID
+P2003,360,Instagram username
+P2397,196,YouTube channel ID
+P8687,276,social media followers
+P791,207,ISIL
+P6890,28,NCHDB asset ID
+P2948,17,Estonian cultural monument ID
+P1535,16,used by
+P706,675,located in/on physical feature
+P10832,246,WorldCat Entities ID
+P1936,120,Digital Atlas of the Roman Empire ID
+P1584,176,Pleiades ID
+P1958,20,Trismegistos Geo ID
+P4245,16,cultural heritage monument in Serbia ID
+P421,384,located in time zone
+P7350,122,Gazetteer for Scotland place ID
+P9284,180,GB1900 ID
+P2951,143,Cultural heritage database in Austria ObjektID
+P7296,3,Lower Austrian Museum ID
+P7917,10,Museums in Austria Code
+P166,128,award received
+P8227,6,Lower Austrian Castle ID
+P9154,145,Heritage Information System ID in the database of cultural heritage in Austria
+P2817,606,appears in the heritage monument list
+P3424,87,Polish cultural heritage register number
+P1082,172,population
+P649,1140,NRHP reference number
+P2025,304,Find a Grave cemetery ID
+P1920,148,CWGC burial ground ID
+P6713,66,Australian War Memorial ID
+P2324,116,quantity buried
+P6244,16,Volksbund ID
+P607,133,participated in conflict
+P2795,377,directions
+P4166,4,Georgian National Register of Monuments ID
+P463,274,member of
+P2186,1084,Wiki Loves Monuments ID
+P6286,109,ICCD ID - S form
+P4133,33,Tourer.it ID
+P9327,8,Cartigli di Bologna ID
+P9331,3,Storiaememoriadibologna.it ID
+P5611,192,BeWeb church ID
+P2848,89,Wi-Fi access
+P527,647,has part(s)
+P5464,274,A Church Near You church ID
+P4330,34,contains
+P2659,187,topographic isolation
+P2130,44,capital cost
+P2581,574,BabelNet ID
+P9721,197,image of entrance
+P1329,372,phone number
+P4244,163,Bavarian monument authority ID
+P9339,157,Bavarian Monument Map object ID (architectural monument)
+P580,57,start time
+P200,195,inflows
+P205,284,basin country
+P4792,45,created by dam
+P7678,53,Wikimapia ID
+P7153,269,significant place
+P797,26,authority
+P11954,16,Unidades de Conservação no Brasil ID
+P289,18,vessel class
+P879,8,pennant number
+P2262,15,draft
+P176,86,manufacturer
+P8047,33,country of registry
+P2261,12,beam
+P11781,5,Shipbucket ID
+P729,224,service entry
+P1093,8,gross tonnage
+P495,39,country of origin
+P2561,92,name
+P901,1,FIPS 10-4 (countries and regions)
+P1417,410,Encyclopædia Britannica Online ID
+P2614,80,World Heritage criteria
+P4171,56,World Heritage Tentative List ID
+P2525,36,Ramsar Sites Information Service ID
+P948,179,page banner
+P9755,4,Scenic Washington scenic drives and road trips ID
+P10514,5,Washington State Parks ID
+P1225,72,U.S. National Archives Identifier
+P7471,159,iNaturalist place ID
+P8588,21,Wisconsin National or State Registers Record ID
+P4342,146,Store norske leksikon (Great Norwegian Encyclopedia) ID
+P3222,43,NE.se ID
+P1612,249,Commons Institution page
+P4889,2,MuIS person or group ID
+P6518,4,Business Registry code (Estonia)
+P1454,126,legal form
+P9321,4,Inforegister ID
+P4702,55,Google Arts & Culture partner ID
+P5282,30,ground level 360 degree view URL
+P13677,41,Kokugakuin University Digital Museum entry ID
+P359,197,Rijksmonument ID
+P88,242,commissioned by
+P2971,359,GCatholic church ID
+P3371,35,Observatoire du Patrimoine Religieux ID
+P3963,58,Clochers de France ID
+P757,120,World Heritage Site ID
+P245,77,Union List of Artist Names ID
+P1017,22,Vatican Library ID (former scheme)
+P950,48,National Library of Spain SpMaBN ID (BNE v1.0)
+P1005,11,Portuguese National Library author ID
+P3500,166,Ringgold ID
+P3065,56,RERO ID (legacy)
+P4146,71,Athenaeum museum ID
+P1481,59,vici.org ID
+P1037,80,director / manager
+P5763,12,Directorio de Museos y Colecciones de España ID
+P8034,42,Vatican Library VcBA ID
+P3987,30,SHARE Catalogue author ID
+P11686,52,University of Barcelona authority ID
+P9984,43,CANTIC ID
+P1607,4,Dialnet author ID
+P10283,20,OpenAlex ID
+P1764,78,Flemish Heritage Object ID
+P393,14,edition number
+P2789,170,connects with
+P795,46,located on linear feature
+P7522,12,SK cinema authority ID
+P8593,115,Hikr waypoint ID
+P912,242,has facility
+P7414,15,State Catalogue of the Museum Fund of Russia museum ID
+P1483,292,kulturnoe-nasledie.ru ID
+P12187,38,Thesaurus Linguae Aegyptiae thesaurus ID
+P8655,145,LoC HABS/HAER/HALS place ID
+P921,104,main subject
+P6698,82,Japan Search name ID
+P154,134,logo image
+P5337,7,Google News topics ID
+P5034,14,National Library of Korea ID
+P8517,99,view
+P8885,24,Namuwiki ID
+P9475,26,Encyclopedia of Korean Culture ID
+P454,736,Structurae structure ID
+P3417,364,Quora topic ID
+P3988,14,National Library Board Singapore ID
+P8350,9,Singapore Infopedia ID (archived)
+P3108,63,Yelp ID
+P4264,36,LinkedIn company or organization ID
+P7085,23,TikTok username
+P8453,20,public transport stop
+P7101,3,privacy policy URL
+P9214,2,FAQ URL
+P11245,9,YouTube handle
+P11892,5,Threads username
+P5818,83,BGCI garden ID
+P12534,9,Singapore Infopedia ID
+P2555,71,fee
+P2572,21,"hashtag (#)"
+P11559,1,TikTok location ID
+P9629,14,Armeniapedia ID
+P5381,263,EGROKN ID
+P5208,70,BAG building ID
+P8897,114,Reliwiki page ID
+P8911,96,Sonneveld-index
+P366,352,has use
+P5200,33,eBird hotspot ID
+P1371,66,ASI Monument ID
+P3326,23,World Waterfall Database ID
+P4614,261,drainage basin
+P2670,155,has part(s) of the class
+P10552,22,World of Waterfalls ID
+P2489,2,hram.by ID
+P2488,6,Belarus Globe URL
+P2491,6,Radzima.org ID
+P632,10,cultural properties of Belarus reference number
+P1249,106,time of earliest written record
+P11671,5,Archivarta ID
+P2001,24,Revised Romanization
+P1942,21,McCune–Reischauer romanization
+P730,72,service retirement
+P1366,35,replaced by
+P136,190,genre
+P8723,16,American Heritage place ID
+P547,100,commemorates
+P8649,29,National Park Service place ID
+P1551,3,Exceptional heritage of Wallonia ID
+P1133,6,Classified properties and protected areas of Wallonia ID
+P7958,16,Chicago Landmarks ID
+P6700,1,Saxony protected area ID
+P3896,122,geoshape
+P3096,16,KML file
+P559,47,terminus
+P1949,24,CulturaItalia ID
+P968,279,email address
+P2900,99,fax number
+P5782,80,DBUnico MIBACT ID
+P2283,66,uses
+P6125,49,number of volunteers
+P1128,99,employees
+P1436,73,collection or exhibition size
+P10425,15,Trip.com hotel ID
+P10290,34,hotel rating
+P10487,35,Skyscanner hotel ID
+P10532,25,Booking.com numeric ID
+P10533,30,Agoda hotel numeric ID
+P5834,6,Leading Hotels of the World hotel ID
+P6283,7,MNopedia ID
+P5514,58,accredited by
+P1769,45,denkXweb object ID
+P1850,104,SSR place name number
+P177,316,crosses
+P2505,148,carries
+P758,80,Kulturminne ID
+P1314,63,number of spans
+P4328,75,Brueckenweb ID
+P5580,4,Norwegian National Road DataBase ID
+P5556,51,KLEKs ID
+P2081,48,BLDAM object ID
+P10626,26,deckenmalerei.eu ID
+P5816,169,state of conservation
+P2473,41,IGPCV ID
+P3759,11,SAHRA heritage site ID
+P2924,74,Great Russian Encyclopedia Online ID (old version)
+P2427,127,GRID ID
+P6782,145,ROR ID
+P12145,29,Cultural Heritage Online (Japan) institution ID
+P3177,26,Patrimonio Web JCyL ID
+P12661,31,Asociation Espanola de Amigos de los Castillos ID
+P4255,7,Banglapedia ID (English)
+P4254,11,Banglapedia ID (Bengali)
+P749,102,parent organization
+P5050,11,UMAC ID
+P2308,1,class
+P2846,65,disabled accessibility
+P4129,71,Cinema Treasures ID
+P3999,101,date of official closure
+P3032,94,adjacent building
+P3481,57,Parks & Gardens UK record ID
+P4376,1,Oklahoma Sports Hall of Fame ID (dead link)
+P2788,25,Czech neighbourhood ID code
+P4080,26,number of houses
+P6885,22,historical region
+P7526,16,Czech cadastral area ID
+P9037,37,BHCL UUID
+P8168,194,FactGrid item ID
+P7181,19,PLIA ID
+P7127,41,AllTrails trail ID
+P10513,4,Oregon State Parks ID
+P1296,233,Gran Enciclopèdia Catalana ID (former scheme)
+P12385,232,Gran Enciclopèdia Catalana ID
+P3642,58,ARCHON code
+P4088,26,Irish National Inventory of Architectural Heritage ID
+P1301,95,number of elevators
+P5764,10,IMA museum ID
+P6400,19,Skimap area ID
+P1791,66,category for people buried here
+P7607,65,WikiTree category or space
+P3466,1,Israeli CBS municipal ID
+P6766,209,Who's on First ID
+P2386,17,diameter
+P6520,11,Lokalhistoriewiki.no article ID
+P1944,17,relief location map
+P1699,261,SkyscraperPage building ID
+P6802,24,related image
+P717,17,Minor Planet Center observatory code
+P1015,60,NORAF ID
+P300,1,ISO 3166-2 code
+P242,224,locator map image
+P6012,57,California Office of Historic Preservation ID
+P6486,34,Pacific Coast Architecture Database building ID
+P11235,28,Dams in Japan number
+P8177,37,Oregon Historic Sites Database ID
+P3449,35,NSW Heritage database ID
+P11101,15,model image
+P3025,63,open days
+P3026,16,closed on
+P144,15,based on
+P3898,4,Hotels.com hotel ID
+P6181,12,Disney A to Z ID
+P12086,55,WikiKids ID
+P8093,46,donations
+P4861,35,Charity Navigator ID (obsolete)
+P2139,53,total revenue
+P10225,36,official shop URL
+P1297,41,IRS Employer Identification Number
+P2403,41,total assets
+P7502,18,Golden ID
+P2382,14,Chemins de mémoire ID
+P854,4,reference URL
+P2783,22,Danish listed buildings case ID
+P9477,36,Trap Danmark ID
+P631,96,structural engineer
+P6776,13,IMTL.org ID
+P6228,9,OesterreichWiki ID
+P1260,101,Swedish Open Cultural Heritage URI
+P9495,89,National Historical Museums of Sweden ID
+P1248,156,KulturNav-ID
+P7847,134,DigitaltMuseum ID
+P3676,74,National Bridge Inventory Number
+P1381,87,bridgehunter.com ID
+P2468,21,Theatricalia theatre ID
+P1369,26,Iranian National Heritage registration number
+P3938,5,named by
+P1586,67,Catalan object of cultural interest ID
+P1600,247,Inventari del Patrimoni Arquitectònic de Catalunya code
+P8309,31,Yle topic ID
+P11159,1,ILAMDIR ID
+P47,84,shares border with
+P982,19,MusicBrainz area ID
+P7197,8,OpenWeatherMap city ID
+P5093,1,road number (Estonia)
+P4640,29,spherical panorama image
+P528,95,catalog code
+P9597,55,type of lens
+P8316,75,sobory.ru ID
+P9343,26,temples.ru ID
+P8543,13,Kultis ID
+P1945,5,street key
+P6799,16,GLIMS ID
+P3185,18,VK username
+P5104,38,New Zealand Gazetteer place ID
+P12860,45,Mapes de Patrimoni Cultural ID
+P9189,18,Geneanet cemetery ID
+P1398,43,structure replaces
+P1529,14,Gertrude ID
+P11627,3,Lighthouse Directory page
+P170,200,creator
+P5400,7,GeoNLP ID (obsolete)
+P1621,29,detail map
+P381,113,PCP reference number
+P9665,73,EGID
+P1624,14,MarineTraffic Port ID
+P7625,10,WPI ID
+P8989,55,category for the view of the item
+P1380,65,BridgeReports.com ID
+P3430,27,SNAC ARK ID
+P2888,16,exact match
+P3977,47,Songkick venue ID
+P11615,1,InfluenceWatch ID
+P8464,4,content partnership category
+P7685,6,CALS Encyclopedia of Arkansas ID
+P4856,27,conscription number
+P11351,27,Czech structural object ID
+P709,134,Historic Environment Scotland ID
+P7630,38,Dictionary of Scottish Architects building ID
+P718,141,Canmore ID
+P4154,3,National Forest Foundation ID
+P4959,21,paris.fr lieux ID
+P452,39,industry
+P7618,44,Virginia Landmarks Register ID
+P2872,18,visitor center
+P1886,46,Global Volcanism Program ID
+P4708,41,VOGRIPA ID
+P3863,13,Italian Navy Lighthouses and Beacons ID
+P7411,7,Pubs Galore ID
+P12496,8,WhatPub pub ID
+P13516,9,CAMRA pub ID
+P3318,37,Guía Digital del Patrimonio Cultural de Andalucía ID
+P8425,37,IAPH code
+P7314,26,TDV Encyclopedia of Islam ID
+P1602,93,Art UK venue ID
+P10873,121,Mapping Museums ID
+P180,112,depicts
+P350,2,RKDimages ID
+P1684,17,inscription
+P1476,28,title
+P1257,2,depicts Iconclass notation
+P9322,9,SVKKL authority ID
+P3412,29,Canadian Environmental Sustainability Indicators ID (Protected areas)
+P1626,14,Thai cultural heritage ID
+P2347,40,YSO ID
+P3922,14,light sector
+P101,66,field of work
+P9637,17,Erfgoedkaart ID
+P6060,10,MoEML ID
+P1617,88,BBC Things ID
+P6200,10,BBC News topic ID
+P4527,39,UK Parliament thesaurus ID
+P9042,24,DiCamillo Database Country House ID
+P910,7,topic's main category
+P4195,4,category for employees of the organization
+P12898,6,Museums in Russia ID
+P5294,56,Church of Norway building ID
+P3219,18,Encyclopædia Universalis ID
+P575,38,time of discovery or invention
+P2596,72,culture
+P13061,12,World Historical Gazetteer place ID
+P3600,8,protected heritage site in Brussels ID
+P3407,42,Klosterdatenbank ID
+P1460,7,NIEA building ID
+P2713,10,sectional view
+P941,13,inspired by
+P9326,5,PatER ID
+P12016,12,Museo Italia ID
+P8768,33,online catalog URL
+P12802,91,poblesdecatalunya.cat ID
+P888,1,JSTOR article ID
+P10565,136,Encyclopedia of China (Third Edition) ID
+P6515,53,DoBIH Number
+P6155,72,Sotheby's Museum Network ID
+P3479,2,Omni topic ID
+P7700,3,Slovak National Library (VIAF) ID
+P5991,2,carbon footprint
+P1430,18,Open Plaques subject ID
+P4079,25,Theatres Trust Database ID
+P2053,152,watershed area
+P403,170,mouth of the watercourse
+P974,96,tributary
+P8138,26,located in the statistical territorial entity
+P3197,18,Federal Heritage Buildings ID (Canada)
+P12754,27,Bildindex der Kunst und Architektur PID
+P7900,22,Monument Atlas Lower Saxony Objekt-ID
+P2618,12,inHerit Place Number
+P12084,11,California State Park ID
+P9705,8,Bauforschung Baden-Württemberg Objekt-ID
+P3125,4,EDRPOU code
+P1320,43,OpenCorporates ID
+P3580,14,SIPCA code
+P3178,3,Zaragoza monument ID
+P12170,15,GeoLOD ID
+P3959,1,NNL item ID
+P8179,34,Canadiana Name Authority ID
+P1823,1,BAnQ work ID
+P633,19,Quebec cultural heritage directory ID
+P2100,20,Banque de noms de lieux du Québec ID
+P9221,5,Danmarks Adresseregister named street ID
+P885,39,origin of the watercourse
+P2348,76,time period
+P4106,5,Finnish archaeological heritage ID
+P3324,20,petit-patrimoine.com ID
+P6332,2,Panorama de l'art ID
+P135,27,movement
+P13023,1,HA! artwork ID
+P3794,16,Dictionary of Sydney ID
+P3008,15,Australian Heritage Database Place ID
+P3789,7,Telegram username
+P8158,11,History Colorado ID
+P2092,14,Bildindex der Kunst und Architektur ID
+P4352,17,BillionGraves cemetery ID
+P193,126,main building contractor
+P4182,26,National Natural Landmarks site ID
+P7479,31,key col
+P4090,9,Biodiversity Repository ID
+P12494,5,NACSIS-CAT library ID
+P3820,40,Flanders Arts Institute venue ID
+P12674,73,Kunstenpunt Knowledge Graph ID
+P13098,2,Finlandssvenska bebyggelsenamn ID
+P1056,23,product or material produced
+P4981,2,Kinoliste ID
+P10593,7,Kinowiki ID (archived)
+P1200,16,category for the water basin
+P742,4,pseudonym
+P2351,35,number of graves
+P8157,6,MémorialGenWeb monument ID
+P13249,73,Museum Data Service museum ID
+P5525,6,CONDEPHAAT ID
+P4401,10,Museus Brazil ID
+P10,49,video
+P2967,22,Queensland Heritage Register ID
+P2547,50,perimeter
+P610,53,highest point
+P1770,42,Romania LMI code
+P12063,15,Pinakes institution ID
+P3723,61,USCG lighthouse ID
+P1071,9,location of creation
+P4750,6,National Historic Ships ID
+P617,5,yard number
+P4589,4,Dreadnought Project page
+P1344,4,participant in
+P3257,2,Queensland place ID
+P1139,45,floors below ground
+P11557,13,Barcelona City Council Heritage Catalog ID
+P3348,12,National Library of Greece ID
+P7225,6,BEACON ID
+P1801,99,plaque image
+P5310,56,Protected Buildings Register in Finland ID
+P5313,55,Protected Buildings Register in Finland Building ID
+P4119,79,NLS Geographic Names Register Place ID
+P1332,7,coordinates of northernmost point
+P1333,7,coordinates of southernmost point
+P1281,23,WOEID
+P10217,20,Oslo Byleksikon article ID
+P1708,38,LfDS object ID
+P1587,26,Slovene Cultural Heritage Register ID
+P181,3,taxon range map image
+P61,13,discoverer or inventor
+P3020,14,residence time of water
+P2234,98,volume as quantity
+P13139,13,ILEC World Lake Database ID
+P4854,8,Uppslagsverket Finland ID
+P2174,2,Museum of Modern Art artist ID
+P169,3,chief executive officer
+P3482,1,Europeana Fashion creator ID
+P6379,18,has works in the collection
+P6295,4,ARTIC artist ID
+P8253,6,OSM Name Suggestion Index ID
+P2088,18,Crunchbase organization ID
+P3888,3,Boijmans artist ID
+P542,13,officially opened by
+P967,2,guest of honor
+P3503,46,LombardiaBeniCulturali building ID
+P3815,19,volcano observatory
+P5573,33,archINFORM location ID
+P4509,4,National Monuments of Namibia Site Reference
+P12800,26,Vikidia article ID
+P6539,18,Catálogo del Patrimonio Cultural de Castilla-La Mancha ID
+P9641,64,fondoambiente.it ID
+P9051,14,ICCD cultural heritage ID
+P3813,5,Bivouac.com pass ID
+P7279,11,Peakbagger key col ID
+P2621,15,Site of Special Scientific Interest (England) ID
+P10053,2,Atlas Project of Roman Aqueducts ID
+P8068,59,ToposText place ID
+P3613,13,Naturvårdsregistret ID
+P4293,5,PM20 folder ID
+P1299,26,depicted by
+P1269,6,facet of
+P4219,14,Tyrolean Art Cadastre inventory ID
+P8616,6,Kansas Historic Resources Inventory ID
+P4249,16,Vincoli in Rete ID
+P8733,7,number of rooms
+P1716,3,brand
+P11219,3,Travel Weekly hotel ID
+P3215,3,SIRET number
+P7787,2,heading
+P1552,14,has characteristic
+P5432,42,setlist.fm venue ID
+P585,10,point in time
+P485,21,archives at
+P10592,4,maPZS trails/locations ID
+P1325,12,external data available at URL
+P2917,9,COAM structure ID
+P859,25,sponsor
+P1273,17,CANTIC ID (former scheme)
+P3866,36,LAWA waterbody ID
+P4212,15,PACTOLS thesaurus ID
+P1280,2,CONOR.SI ID
+P8603,4,Istrapedia ID
+P1813,36,short name
+P4007,5,DBS ID
+P5505,16,WorldCat Registry ID
+P3824,48,permanent building number VTJ-PRT
+P5097,25,Logainm ID
+P9591,3,"#SOSBrutalism ID"
+P2751,37,Roller Coaster Database ID
+P7764,7,Archives Portal Europe ID
+P4662,4,SAN archive conservator ID
+P5504,14,RISM ID
+P11550,8,RISM siglum
+P8038,7,SIUSA archive conservator ID
+P121,12,item operated
+P8165,22,Maryland's National Register Properties ID
+P8282,22,Medusa NRHP ID
+P10917,2,PlaymakerStats.com stadium ID
+P8775,8,Soccerway venue ID
+P8318,6,WorldFootball.net stadium ID
+P460,38,said to be the same as
+P612,35,mother house
+P4120,20,Ontario Heritage Act Register ID
+P8587,2,Legacies of British Slave-ownership place ID
+P1459,75,Cadw Building ID
+P4658,63,Coflein ID
+P4697,5,Historic Place Names of Wales ID
+P5918,1,Sprockhoff-ID
+P8430,5,Wien Kulturgut: Kunstwerke im öffentlichen Raum ID
+P287,66,designed by
+P2673,48,next crossing upstream
+P2674,49,next crossing downstream
+P473,46,local dialing code
+P3639,7,KEPN ID
+P3118,8,OpenDomesday settlement ID
+P836,4,GSS code (2011)
+P3627,10,Survey of English Place-Names ID
+P1937,15,UN/LOCODE
+P4661,38,reservoir created
+P2225,22,discharge
+P1368,44,National Library of Latvia ID
+P6870,2,Latvian National Encyclopedia Online ID
+P1990,23,species kept
+P1451,5,motto text
+P488,22,chairperson
+P12966,13,Mapcarta ID
+P6104,17,maintained by WikiProject
+P5391,8,Norwegian Polar Institute place name ID
+P94,40,coat of arms image
+P6644,8,Fandango theater ID
+P5598,5,Places of Worship Inventory ID
+P3342,27,significant person
+P4977,3,IDA place ID
+P4005,8,Bavarikon ID
+P2851,29,payment types accepted
+P2099,38,BC Geographical Names ID
+P1700,72,SIPA ID
+P1059,14,CVR number
+P3609,89,Recreation.gov gateway ID
+P5164,34,Flanders Arts Institute organisation ID
+P3425,16,Natura 2000 site ID
+P3259,3,intangible cultural heritage status
+P6324,1,INE ID (Portugal)
+P36,11,capital
+P1334,5,coordinates of easternmost point
+P1335,5,coordinates of westernmost point
+P3515,42,NPCA ID
+P3516,41,National Park Foundation ID
+P4083,43,Park Alpha Code
+P7129,42,PEPC park ID
+P7867,18,category for maps or plans
+P6569,5,taxon especially protected in area
+P7149,21,OhRanger.com ID
+P8450,24,peak bagging classification
+P12855,33,BHMPI OBJ ID
+P3137,128,parent peak
+P217,13,inventory number
+P5094,22,HPIP ID
+P6542,1,Inventário dos Monumentos RJ ID
+P9211,13,Wisconsin Architecture and History Inventory ID
+P5957,30,ID of Inventory of the Archaeological and Paleontological Heritage of Catalonia
+P3712,2,has goal
+P5023,5,activity policy in this place
+P13301,2,National Trust Heritage Records ID
+P239,4,ICAO airport code
+P238,6,IATA airport code
+P240,1,FAA airport code
+P529,4,runway
+P3872,15,patronage
+P3007,26,Cadw Monument ID
+P4777,5,has boundary
+P4868,13,Hispania Nostra Red List code
+P7014,11,terms of service URL
+P9673,6,museumPASSmusées ID
+P1365,66,replaces
+P1581,33,official blog URL
+P10987,18,RailScot location ID
+P197,39,adjacent station
+P81,36,connecting line
+P5595,7,number of platform faces
+P1103,19,number of platform tracks
+P2787,39,longest span
+P2793,15,clearance
+P457,4,foundational text
+P1616,6,SIREN number
+P7659,24,POWiS ID
+P1207,62,NUKAT ID
+P1315,24,NLA Trove people ID
+P4399,13,Itaú Cultural ID
+P6006,23,Museum Universe Data File ID
+P2494,26,Latvian cultural heritage register ID
+P4848,25,Libraries.org ID
+P7231,1,eStudánky ID
+P2148,3,distance from river mouth
+P7135,24,Rijksmonument complex ID
+P8519,62,RKD thesaurus ID
+P469,16,lake on watercourse
+P15,33,route map
+P1336,3,territory claimed by
+P804,6,GNIS Antarctica ID
+P3230,6,SCAR Composite Gazetteer place ID
+P5909,34,HKCAN ID
+P3036,1,precipitation height
+P2424,35,Berlin cultural heritage ID
+P4141,63,Gatehouse Gazetteer place ID
+P4117,51,Historic England research records ID
+P1997,13,Facebook location ID
+P1427,5,start point
+P1444,3,destination point
+P7252,10,degree of difficulty
+P4672,22,Early Modern Letters Online location ID
+P504,10,shipping port
+P150,4,contains the administrative territorial entity
+P4081,14,BHL creator ID
+P5549,4,INEPAC ID
+P5760,17,Petit Futé site ID
+P6803,13,taxon found at location
+P2899,1,minimum age
+P6216,8,copyright status
+P4135,1,maximum age
+P3057,16,Charity Commission no.
+P11921,4,Theapolis theatre ID
+P8293,9,AusStage venue ID
+P7170,12,register of real estate NKP
+P10323,4,Bergen byleksikon ID
+P86,4,composer
+P2047,8,duration
+P6839,7,TV Tropes ID
+P5247,4,Giant Bomb ID
+P9803,15,UEFA stadium category
+P8814,17,WordNet 3.1 Synset ID
+P6787,5,Arachne building ID
+P10510,19,Arachne entity ID
+P8132,31,Texas Historic Sites Atlas ID
+P9943,32,Hill Museum & Manuscript Library ID
+P1799,15,Maltese Islands National Inventory of Cultural Property ID
+P11296,8,Cultural Good of Croatia ID
+P8239,63,MACRIS ID
+P535,6,Find a Grave memorial ID
+P1064,36,track gauge
+P10005,5,Remontees-mecaniques.net ID
+P3846,1,DBC author ID
+P106,2,occupation
+P1412,1,"languages spoken, written or signed"
+P1807,7,Great Aragonese Encyclopedia ID
+P8408,10,KBpedia ID
+P7305,39,Online PWN Encyclopedia ID
+P989,9,spoken text audio
+P8242,4,Niden INE
+P4275,36,Japanese Database of National Cultural Properties ID
+P6473,7,NMSRCP reference number
+P3569,2,Cultureel Woordenboek ID
+P5019,15,Brockhaus Enzyklopädie online ID
+P6366,42,Microsoft Academic ID
+P5587,17,Libris-URI
+P207,5,bathymetry image
+P1589,1,lowest point
+P6900,14,NicoNicoPedia ID
+P3182,23,FANTOIR code
+P9242,5,Whiskybase distillery ID
+P4266,13,Bavarian geotope ID
+P7514,15,landscape architect
+P4015,7,Vimeo ID
+P2850,1,Apple Music artist ID (U.S. version)
+P7699,17,National Library of Lithuania ID
+P1375,7,NSK ID
+P1687,11,Wikidata property
+P4871,3,GEPRIS organization ID
+P5508,3,archINFORM person/group ID
+P11971,2,NFDI4Culture ID
+P12984,4,Stadtwiki Karlsruhe ID
+P4246,5,LfD-HB object ID
+P630,16,Paris city digital code
+P13133,18,TOPO ID
+P3638,8,Oorlogsmonument ID
+P6262,16,Fandom article ID
+P10192,1,Homosaurus ID (V3)
+P9827,1,GSSO ID
+P9725,30,EBIDAT ID
+P195,16,collection
+P608,1,exhibition history
+P3711,14,Vanderkrogt.net Statues ID
+P6412,2,Gran Enciclopèdia de la Música ID
+P1651,12,YouTube video ID
+P8567,2,The Living New Deal ID
+P10758,2,TOBuilt ID
+P3628,20,British History Online VCH ID
+P1702,41,DGPC ID
+P2754,11,production date
+P1838,55,PSS-archi ID
+P3401,11,Wilderness Connect ID
+P805,2,statement is subject of
+P10579,5,IDU theatre building ID
+P9047,6,archaeological site of
+P8828,16,AAA attraction ID
+P9938,2,Densho Encyclopedia ID
+P971,22,category combines topics
+P4059,24,Irish National Monument ID
+P4057,32,Irish Sites and Monuments Record ID
+P1837,2,Gaoloumi ID
+P8249,10,MDAH's HRI ID
+P396,12,SBN author ID
+P587,13,MMSI
+P10343,6,Key Biodiversity Areas factsheet ID
+P10611,3,has certification
+P11266,4,contact page URL
+P1278,15,Legal Entity Identifier
+P3836,16,Pinterest username
+P6264,9,Harvard Index of Botanists ID
+P13092,46,KISTI institute ID
+P2372,8,ODIS ID
+P4013,3,Giphy username
+P2762,4,CTBUH Skyscraper Center building complex ID
+P3514,7,U.S. National Geodetic Survey ID
+P7233,1,Washington Trails Association Hiking Guide ID
+P11408,21,Pixiv Encyclopedia ID
+P11012,5,EU Knowledge Graph item ID
+P7304,10,Highland Historic Environment Record ID
+P5735,8,Historic Hotels Worldwide ID
+P444,13,review score
+P10227,7,National Library of Ireland ID
+P6478,8,Mecklenburg-Vorpommern protected area ID
+P8406,37,Grove Art Online ID
+P6566,3,Indonesian Cultural Heritage Registration System ID
+P3544,7,Te Papa agent ID
+P1662,1,DOI prefix
+P6683,14,Alexander Turnbull Library ID
+P6773,9,HAL structure ID
+P2037,3,GitHub username
+P3548,1,Australian Business Number
+P10068,2,SEEK company ID
+P8501,14,Gateway to Research organisation ID
+P9996,2,Chi era Costui plaque ID
+P3507,23,Bivouac.com mountain ID
+P5063,21,Interlingual Index ID
+P670,1,house number
+P11079,3,Linktree ID
+P4948,5,DDB item ID
+P12597,23,museum-digital person ID
+P7695,11,e-WV: The West Virginia Encyclopedia ID
+P10040,7,Lithuanian Heritage Registry code
+P9439,13,National Inventory of Dams ID
+P2699,9,URL
+P2503,11,Historical Gazetteer (GOV) ID
+P2814,5,P-number
+P7004,22,AtlasFor ID
+P10856,1,National Archives of Australia entity ID
+P11832,2,satellite view
+P930,13,type of electrification
+P759,5,Alberta Register of Historic Places ID
+P4055,7,Norwegian List of Lights ID
+P3308,4,lib.reviews ID
+P9811,8,Asian Historical Architecture structure ID
+P10241,10,individual of taxon
+P710,26,participant
+P2650,5,interested in
+P2109,36,nominal power output
+P10682,9,EIA plant ID
+P3403,3,coextensive with
+P7621,3,Church Heritage Cymru ID
+P11855,12,altesdresden.de object ID
+P8713,15,Stadtwiki Dresden article
+P2270,9,Emporis building complex ID
+P1661,2,Alexa rank
+P1656,5,unveiled by
+P8992,1,1914-1918-Online ID
+P1830,18,owner of
+P13384,17,Clio-online organization ID
+P5515,20,Znicenekostely ID
+P4613,15,Encyclopedia of Modern Ukraine ID
+P12835,7,Census ID
+P11912,4,myjewishitaly.it ID
+P5002,14,Orthodox Encyclopedia ID
+P1256,1,Iconclass notation
+P3518,9,Smithsonian trinomial
+P7396,2,Beachsafe Beach Key
+P11970,11,Kastelenlexicon ID
+P4102,13,Atlas of Hillforts ID
+P2595,14,maximum gradient
+P1471,8,reporting mark
+P10654,4,rack system
+P3438,5,vehicle normally used
+P3059,14,Architectuurgids building ID
+P10989,4,RailScot line or company ID
+P345,7,IMDb ID
+P57,2,director
+P161,2,cast member
+P577,6,publication date
+P364,2,original language of film or TV show
+P58,2,screenwriter
+P1874,2,Netflix ID
+P3138,2,OFDb film ID
+P1970,2,MovieMeter film ID
+P3143,2,elFilm film ID
+P2603,3,Kinopoisk film ID
+P2529,2,ČSFD film ID
+P1562,2,AllMovie title ID
+P3302,2,Open Media Database film ID
+P3495,1,FilmPolski.pl ID
+P3212,2,ISAN
+P2334,2,Swedish Film Database ID
+P2704,2,EIDR content ID
+P1258,2,Rotten Tomatoes ID
+P4438,2,"BFI Films, TV and people ID"
+P4665,2,CineMagia title ID
+P156,25,followed by
+P1040,2,film editor
+P272,3,production company
+P5032,2,Filmweb.pl film ID
+P437,2,distribution format
+P750,3,distributed by
+P6127,2,Letterboxd film ID
+P4947,2,TMDB movie ID
+P344,2,director of photography
+P4529,2,Douban film ID
+P4282,2,LUMIERE film ID
+P8013,3,Trakt.tv ID
+P11460,2,Plex media key
+P5786,2,Moviepilot.de film ID
+P12096,2,Kinobox film ID
+P12241,2,Schnittberichte.com title ID
+P12683,2,FilmVandaag ID
+P12196,2,TheTVDB movie ID
+P12347,1,NientePopCorn movie ID
+P12492,3,Trakt.tv film ID
+P771,3,Swiss municipality code
+P774,8,FIPS 55-3 (locations in the US)
+P9148,18,Saxony-Anhalt cultural heritage object ID
+P5787,5,Ski Jumping Hill Archive ID
+P8622,2,hill size
+P8620,2,construction point
+P3119,2,Code for China Reservoir Name
+P4238,11,webcam page URL
+P5177,17,Victorian Heritage Register ID
+P3443,13,Victorian Heritage Database ID
+P5734,8,Historic Hotels of America ID
+P5904,17,ASCE Historical Civil Engineering Landmark ID
+P6736,11,Drobné památky ID
+P1416,24,affiliation
+P6287,13,ICCD ID - CF form
+P4038,2,Danish List of Lights and Fog signals ID
+P13205,9,Amsterdam Monumentenstad ID
+P8223,1,K-Scholar ID
+P92,13,main regulatory text
+P4812,2,Statistical Service of Cyprus Geocode
+P3029,15,UK National Archives ID
+P998,11,Curlie ID
+P8747,12,DC Historic Sites place ID
+P10297,5,Google Arts & Culture entity ID
+P9601,15,official map URL
+P9885,7,Bing entity ID
+P1669,14,Cultural Objects Names Authority ID
+P8653,2,Museen Dresden article ID
+P10451,10,Berlin Street ID
+P11874,4,Archivio digitale Fondo Edifici di Culto ID
+P1822,11,Denkmalliste Hamburg object ID
+P4033,5,Mastodon address
+P9000,9,World History Encyclopedia ID
+P155,34,follows
+P3377,1,Bloomberg company ID
+P1644,19,messes.info Catholic church ID
+P4009,10,RKY national built heritage environment ID
+P5079,17,NVE Lake Database ID
+P50,5,author
+P7883,5,Historical Marker Database ID
+P2927,4,water as percent of area
+P10622,5,per capita income
+P1538,7,number of households
+P3179,21,territory overlaps
+P9807,3,SNK ID
+P6293,3,YSA ID
+P2966,60,National Library of Wales Authority ID
+P3353,4,National Recreation Trails Database ID
+P7982,5,Hrvatska enciklopedija ID
+P3941,5,Israel Antiquities Authority ID
+P10392,10,INPA park ID
+P2847,4,Google+ ID
+P1545,18,series ordinal
+P279,15,subclass of
+P5858,7,Index Herbariorum code
+P7644,4,Encyclopedia of Cleveland History ID
+P3153,9,Open Funder Registry funder ID
+P5129,3,Stepwell Atlas ID
+P9891,1,UK Renewable Energy Planning Database ID
+P11610,1,National Grid Balancing Mechanism unit ID
+P8645,4,Energy Identification Code
+P13333,5,Global Energy Monitor Wiki ID
+P3038,17,IWM memorial ID
+P5956,15,War Memorials Online ID
+P11840,16,French sports venue number
+P2014,5,Museum of Modern Art work ID
+P12528,3,TNHR&CE temple ID
+P763,3,PEI Register of Historic Places ID
+P2922,5,month of the year
+P609,10,terminus location
+P13337,10,domain name
+P4587,2,Argentinian Historic Heritage ID
+P9226,1,ARAE ID
+P11036,1,Instagram post ID
+P4345,11,director of archaeological fieldwork
+P677,30,ÚSOP code
+P770,3,cause of destruction
+P9878,1,Encyclopaedia of Islam (first edition) ID
+P9393,1,Tacoma-Pierce County Buildings Index ID
+P1192,22,connecting service
+P13541,1,Snopes ID
+P3066,18,GLAM ID
+P4174,1,Wikimedia username
+P11702,12,information sign
+P4170,21,America's National Parks store ID
+P8623,6,American Battlefield Trust battlefield ID
+P10578,4,IDU foreign theatre ID
+P9285,1,Stadtlexikon Karlsruhe ID
+P296,13,station code
+P16,20,transport network
+P11816,18,theCrag ID
+P4592,15,Mountain Project ID
+P5011,9,Prazdne Domy building ID
+P740,15,location of formation
+P1404,7,World Glacier Inventory ID
+P9330,6,Washington Place Names ID
+P5981,2,Encyclopedia Virginia ID
+P4814,7,Inventories of American Painting and Sculpture control number
+P3517,21,Geographical Names Board of NSW ID
+P1456,2,list of monuments
+P520,3,armament
+P2477,11,BDRC Resource ID
+P10600,2,Atlas of Cultural Heritage Calabria cultural place ID
+P6849,1,DR topic ID
+P828,7,has cause
+P6010,2,Encyclopedia of Alabama ID
+P6659,34,Baden-Württemberg protected area ID
+P2520,10,UNESCO Biosphere Reserve URL
+P5696,1,Indian Railways station code
+P3788,3,BNMM authority ID
+P7960,1,Joconde discovery ID
+P5555,10,schematic
+P8463,33,SAH Archipedia building ID
+P6592,2,OpenStreetMap zoom level
+P4183,3,angle from vertical
+P551,1,residence
+P9545,11,Encyclopedia of China (Second Edition) ID
+P7891,1,EFIS filmfirm ID
+P3994,8,racon signal
+P9713,3,Swedish National Archive agent ID
+P9936,5,Indonesian Museum National Registration System ID
+P6346,1,statutory purpose
+P9168,1,Hauts-de-France Inventory ID
+P800,6,notable work
+P6230,3,Bavarian protected area ID
+P9756,34,Schoenberg Database of Manuscripts name ID
+P1885,10,cathedral
+P11135,7,Project Identification Code (Dams)
+P6117,8,Envanter.gov.tr Monument ID
+P12961,3,monument ID in the archive of Linz
+P6102,16,Schleswig-Holstein cultural heritage object ID
+P6460,1,Swedish Organization Number
+P5785,5,EU Participant Identification Code
+P3608,7,EU VAT number
+P6269,8,API endpoint URL
+P1543,1,monogram
+P9798,1,Classification of the Functions of Government
+P2984,1,Snapchat username
+P3630,4,Babelio author ID
+P4771,4,compArt institution ID
+P1149,9,Library of Congress Classification
+P3035,1,ISBN publisher prefix
+P3280,5,BAnQ authority ID
+P7293,27,National Library of Poland MMS ID
+P1938,1,Project Gutenberg author ID
+P5490,11,artist-info location ID
+P1559,8,name in native language
+P9304,5,Encyclopedia of Melbourne ID
+P3472,10,VICNAMES Place ID
+P1036,2,Dewey Decimal Classification
+P5048,1,Church of Sweden ID
+P882,1,FIPS 6-4
+P12701,13,Iconoteca dell'Accademia di architettura ID
+P9372,1,NHS Organisation Data Service ID
+P5726,1,Pietre della Memoria ID
+P8786,14,dedicated heritage entity
+P8520,15,TCLF ID
+P8449,16,Churches in Limburg ID
+P3086,8,speed limit
+P465,6,sRGB color hex triplet
+P12340,3,National Natural Parks System ID
+P12119,7,Minnesota State Parks and Recreation Areas ID
+P6801,1,number of hospital beds
+P550,1,chivalric order
+P6404,1,Treccani's Dizionario di Storia ID
+P4223,3,Treccani's Enciclopedia Italiana ID
+P3365,9,Treccani ID
+P8636,1,McClintock and Strong Biblical Cyclopedia ID
+P11137,18,Reddit topic ID
+P2863,11,Nederlandse Molendatabase ID
+P2866,11,Hollandsche Molen ID
+P7789,11,Ten-Bruggencatenummer
+P12772,10,Milldatabase ID
+P9757,4,Schoenberg Database of Manuscripts place ID
+P6113,8,Playbill venue ID
+P523,1,temporal range start
+P10811,2,Scottish Highland Bridges ID
+P9759,12,bridge number
+P5266,7,Finnish national bibliography corporate name ID
+P8980,11,KANTO ID
+P1947,4,Mapillary ID
+P724,2,Internet Archive ID
+P6762,1,FilmFreeway ID
+P7873,2,EFIS film festival ID
+P582,17,end time
+P5601,14,TCI destination ID
+P3974,16,nature preserve in North Rhine-Westphalia ID
+P7691,6,The Oregon Encyclopedia ID
+P2067,10,mass
+P5634,5,Theatrum ID
+P6560,3,Saxony-Anhalt protected area ID
+P5965,1,LUBW Protected Area No
+P2012,2,cuisine
+P158,3,seal image
+P6015,7,Handbook of Texas ID
+P9593,4,Museums in Styria ID
+P41,9,flag image
+P2936,12,language used
+P12144,14,Cultural Heritage Online (Japan) heritage ID
+P1376,8,capital of
+P2652,9,partnership with
+P909,2,Nova Scotia Register of Historic Places ID
+P7308,4,National Wildlife Refuge Trails ID
+P8289,1,parish church(es)
+P10605,1,Atlante Beni Culturali Calabria item ID
+P3394,4,Finnish Lake ID
+P27,2,country of citizenship
+P966,3,MusicBrainz label ID
+P837,4,day in year for periodic occurrence
+P51,7,audio
+P10422,3,Ghana Place Names URL
+P4356,7,Megalithic Portal ID
+P12907,4,JTA Sightseeing Database ID
+P5599,6,Inventory of Quebec's Places of Worship ID
+P5289,7,World Stadium Database ID
+P3241,12,Catholic Encyclopedia ID
+P664,5,organizer
+P8240,14,"National Register Database, Louisiana ID"
+P9198,3,Encyclopédie berbère article ID
+P1373,1,daily patronage
+P3858,12,route diagram template
+P2354,2,has list
+P12677,1,timetable/schedule URL
+P8741,1,Great Places ID
+P4881,4,Maison d'écrivain ID
+P5739,4,Pontificia Università della Santa Croce ID
+P4829,2,Swiss Enterprise Identification Number
+P7763,2,copyright status as a creator
+P9210,1,Pays de la Loire inventory ID
+P5184,1,Daum Encyclopedia ID
+P8650,1,MnDOT Historic Bridges ID
+P9906,4,inscription image
+P6070,5,BirdLife International IBA ID
+P2257,3,event interval
+P553,2,website account on
+P9153,1,VAi building ID
+P8083,1,Visit Tuscany ID
+P4896,5,3D model
+P1449,21,nickname
+P7865,4,CoBiS author ID
+P11996,14,Cent cols ID
+P539,5,Museofile ID
+P6280,1,Berlin protected area ID
+P12137,6,Linked Open Data Comune Firenze ID
+P7469,2,orientation
+P4350,1,salinity
+P6706,12,De Agostini ID
+P4431,2,Google Doodle
+P8883,1,BBC sound effects asset ID
+P5207,13,BAG public space ID
+P1943,5,location map
+P1142,1,political ideology
+P5513,7,Enciclopèdia de l'Esport Català ID
+P9106,6,Oxford Classical Dictionary ID
+P9921,1,Issuu ID
+P12127,5,Art Platform Japan ID
+P5388,1,Bulgarian Antarctic Gazetteer ID
+P8506,1,power plant operating licence (Turkey)
+P6108,13,IIIF manifest URL
+P167,11,structure replaced by
+P4423,9,Portuguese lighthouse ID
+P4046,2,SIMC place ID
+P5694,6,Moroccan cultural heritage ID
+P4688,5,geomorphological unit
+P1711,15,British Museum person or institution ID
+P761,4,Lake ID (Sweden)
+P2856,5,EU Surface Water Body Code
+P4002,3,WFD Ecological status
+P3643,3,significant environmental impact
+P4202,3,WFD Chemical status
+P8320,4,EU-Football.info stadium ID
+P2845,1,RAN ID
+P3876,7,category for alumni of educational institution
+P4813,2,PARES ID
+P9263,3,Provence-Alpes-Côte d'Azur Inventory ID
+P13311,7,Digital Scriptorium Catalog item ID
+P3227,4,Cultural Heritage Kosovo ID
+P3914,2,GuideStar Israel organization ID
+P1438,7,Jewish Encyclopedia ID (Russian)
+P1424,1,topic has template
+P7084,5,related category
+P7888,3,merged into
+P4224,2,category contains
+P5140,1,coordinates of geographic center
+P9209,2,Normandie inventory ID
+P11514,21,Great Russian Encyclopedia portal ID
+P9470,4,HistoryLink essay number
+P5946,1,SUCA code
+P8355,9,Helsinki persistent building ID Ratu
+P4595,11,post town
+P1019,8,web feed URL
+P3710,3,Jewish Encyclopedia Daat ID
+P8447,2,Unique Street Reference Number
+P8493,2,Denkmaldatenbank Thurgau ID
+P189,5,location of discovery
+P2079,5,fabrication method
+P11784,2,Soprintendenza Speciale di Roma place ID
+P6192,3,Hembygdsportalen ID
+P6233,10,Place Names Register ID (Estonia)
+P9909,2,e-Maapõu locality ID
+P1183,8,Gewässerkennzahl
+P3502,2,Ameblo username
+P7323,11,Archnet site ID
+P6389,3,Skiresort.info ID
+P6251,2,catchphrase
+P414,3,stock exchange
+P10464,1,KLADR ID
+P10132,1,Saint Petersburg Encyclopedia ID
+P4161,7,Michelin Voyages ID
+P2096,1,media legend
+P1441,7,present in work
+P6237,4,real estate developer
+P8226,6,Wyoming SHPO ID
+P442,2,China division code for Statistics
+P2716,4,montage image
+P1824,5,road number
+P14,5,traffic sign
+P1302,1,primary destinations
+P1622,1,driving side
+P13410,2,Cultural Heritage Azerbaijan ID
+P8352,10,Veldkruus ID
+P4725,2,C-SPAN organization ID
+P3393,5,LittleSis organization ID
+P7952,1,The First Amendment Encyclopedia ID
+P3170,11,Cultural Heritage Armenia ID
+P7054,3,misas.org Catholic church ID
+P7372,1,memoriademadrid publication ID
+P3019,3,railway signalling system
+P6645,4,Stedelijk Museum Amsterdam ID
+P7666,3,Visuotinė lietuvių enciklopedija ID
+P2790,2,net tonnage
+P1099,1,number of masts
+P6141,3,À nos grands hommes ID
+P6821,9,Alvin ID
+P8861,3,FINA Wiki ID
+P7846,3,Beta maṣāḥǝft ID
+P10480,1,symogih.org ID
+P178,3,developer
+P9498,2,Enzyklopädie des europäischen Ostens ID
+P11888,1,Romanian river code
+P11389,1,Flemish Heritage designation object ID
+P1732,6,Naturbase ID
+P12757,1,Islamic Art and Architecture ID
+P648,10,Open Library ID
+P3267,10,Flickr user ID
+P3891,1,observing time available
+P8250,4,RI National Register Search ID
+P4568,12,SNCZI-IPE reservoir ID
+P395,4,licence plate code
+P6277,1,Objectif Gard topic ID
+P8658,2,Syro-Malabar Catholic Church ID
+P9471,2,Art for the City inventory number
+P2093,4,author name string
+P4755,6,UK railway station code
+P12928,5,TIPLOC code
+P963,4,streaming media URL
+P6727,2,Dimore Storiche Italiane ID
+P4970,4,alternative name
+P4300,2,YouTube playlist ID
+P1116,6,ELSTAT geographical code
+P4591,3,National Inventory of Canadian Military Memorials ID
+P7011,3,Russian organisation number
+P10786,1,date of incorporation
+P9623,4,Price One Penny library ID
+P8703,1,entry in abbreviations table
+P12809,2,vehicle keeper marking (VKM)
+P9472,7,Cimiterium ID
+P4820,1,TORA ID
+P11489,3,1001Tracklists source ID
+P12062,3,Pinakes city ID
+P12037,1,Ginto ID
+P8169,3,Heritage Gateway ID
+P1110,2,attendance
+P3320,2,board member
+P3920,7,Canadian Coastguard Lighthouse ID
+P1670,5,Canadiana Authorities ID (former scheme)
+P5361,2,BNB person ID
+P3847,10,Open Library subject ID
+P4272,6,DPLA subject term
+P8349,2,Proleksis enciklopedija ID
+P9918,7,Kallías ID
+P6329,1,Share-VDE 1.0 author ID
+P3596,3,Danish ancient monument ID
+P6385,3,Krugosvet article
+P11028,1,Football 24 article ID
+P13208,2,National Football Teams.com stadium ID
+P5623,2,type of water supply
+P8601,4,Barcelona Public art ID
+P4803,4,Amtrak station code
+P11109,8,Onestop ID
+P407,5,language of work or name
+P4430,1,New York City Parks monument ID
+P7319,2,ExplorePaTrails ID
+P5765,3,The Park Database ID
+P833,12,interchange station
+P4003,5,Facebook page ID
+P6778,7,OBO Gazetteer ID
+P9585,4,Lexikon der österreichischen Provenienzforschung ID
+P458,3,IMO ship number
+P5887,2,Arkivportalen agent ID
+P4091,10,Irish Grid Reference
+P2052,6,speed
+P6602,2,Rhineland-Palatinate protected area ID
+P1268,1,represents
+P906,7,SELIBR ID
+P8831,3,Museum Day ID
+P3041,19,luminous intensity
+P5421,1,Trading Card Database name ID
+P1640,10,curator
+P868,2,foods traditionally associated
+P2868,1,subject has role
+P13242,3,Répertoire du patrimoine bâti de Québec ID
+P12379,1,Brussels Inventory of Architectural Heritage ID
+P6814,2,NWBib ID
+P3610,5,fare zone
+P2559,2,Wikidata usage instructions
+P8671,3,Deutsche Bahn station code
+P954,4,IBNR ID
+P6724,1,Trainline ID
+P5606,4,class of station
+P7345,1,IGNrando' ID
+P2541,5,operating area
+P3347,5,PermID
+P4093,1,Australian Statistical Geography 2016 ID
+P10112,1,Australian Statistical Geography 2021 ID
+P11915,2,UIA Open Yearbook organization website ID
+P9951,3,Greek Castles ID
+P10231,4,WikiStrinda article ID
+P9916,2,Journées européennes du patrimoine ID
+P1717,12,Sandre river ID
+P9552,2,MyBIS protected area ID
+P8272,2,BaGLAMa GID
+P3738,1,minimum wavelength of sensitivity
+P3737,1,maximum wavelength of sensitivity
+P7499,2,Van Wijngaarden quarry ID
+P1903,1,volcanic explosivity index
+P5942,1,Protected objects Ostbelgien ID
+P9152,2,CollectieGelderland creator ID
+P1014,3,Art & Architecture Thesaurus ID
+P8217,13,iDAI.gazetteer ID
+P13613,2,Enciclopedia Galega Universal ID
+P8704,2,Spotify playlist ID
+P5449,2,Inventory of French sanctuaries ID
+P1114,1,quantity
+P9493,7,artist files at
+P840,1,narrative location
+P162,2,producer
+P915,1,filming location
+P1804,1,DNF film ID
+P1237,1,Box Office Mojo film ID (former scheme)
+P480,1,FilmAffinity film ID
+P1265,1,AlloCiné film ID
+P2346,1,Elonet movie ID
+P1712,1,Metacritic ID
+P2518,1,Scope.dk film ID
+P1411,5,nominated for
+P2465,1,Allcinema film ID
+P2508,1,KINENOTE film ID
+P2554,1,production designer
+P2747,1,Filmiroda rating
+P3107,1,LdiF ID
+P905,1,PORT film ID
+P3129,1,Cine.gr film ID (archived)
+P3203,1,Ciné-Ressources film ID
+P3141,1,EDb film ID
+P1981,1,FSK film rating
+P2638,1,TV.com ID
+P3402,1,CNC film rating (Romania)
+P1431,1,executive producer
+P2061,1,aspect ratio (W:H)
+P3593,1,AFI Catalog of Feature Films ID
+P3650,1,JMK film rating
+P3933,1,Cinema.de ID
+P3844,1,Deutsche Synchronkartei film ID
+P3135,1,elCinema film ID
+P2509,1,Movie Walker Press film ID
+P3804,1,TV Guide show ID (former scheme)
+P2631,1,TCM Movie Database film ID
+P3808,1,The Numbers movie ID
+P4276,1,Cinémathèque québécoise work ID
+P4632,1,Bechdel Test Movie List ID
+P4783,1,Movieplayer film ID
+P4786,1,cinematografo.it film ID
+P4780,1,MYmovies audiovisual work ID
+P5099,1,Il mondo dei doppiatori ID
+P2515,1,costume designer
+P4515,1,Prisma ID
+P2703,1,BFI National Archive work ID
+P6145,1,Academy Awards Database film ID
+P4969,2,derivative work
+P5905,2,Comic Vine ID
+P2142,1,box office
+P3077,1,Cineplex Germany film ID
+P6562,1,Google Play Movies & TV ID
+P5970,1,Medierådet rating
+P2755,1,exploitation mark number
+P2758,1,CNC film rating (France)
+P7970,1,FandangoNow ID (deprecated scheme)
+P8033,1,Movie Review Query Engine ID
+P179,13,part of the series
+P8345,4,media franchise
+P1434,1,takes place in fictional universe
+P7777,1,AdoroCinema film ID
+P7975,1,Filmfront film ID (archived)
+P6398,1,iTunes movie ID
+P5021,4,assessment
+P9586,1,Apple TV movie ID
+P674,1,characters
+P1657,1,MPA film rating
+P5253,1,FilmTv.it movie ID
+P2408,1,set in period
+P10773,1,Afisha movie ID
+P8958,1,ClassInd audiovisual work ID
+P3216,1,ClassInd rating
+P1316,1,Swedish Media Database ID
+P8673,1,Naver movie ID
+P11190,1,WMOOV movie ID
+P8921,1,KOBIS film ID
+P7132,1,ComingSoon.it film ID
+P8908,1,CINE21 film ID
+P7204,1,Mafab.hu film ID
+P8920,1,Movist film ID
+P10699,1,FamousFix topic ID
+P11346,1,Cinematografo.it film ID (new)
+P5128,1,ICAA film catalogue ID
+P11386,1,Listal ID
+P8823,1,Xfinity Stream ID
+P7595,1,Disney+ movie ID
+P7285,1,Writers Guild of America project ID
+P6058,5,Larousse ID
+P12034,1,Médiathèque Numérique CVS ID
+P5749,1,Amazon Standard Identification Number
+P5357,1,Encyclopedia of Science Fiction ID
+P10100,1,SensCritique work ID
+P8092,1,EcuRed article
+P12264,1,Moviefone movie ID
+P12222,1,Filmweb.no film ID
+P5733,1,Bilibili bangumi ID
+P2756,1,EIRIN film rating
+P3156,1,Australian Classification
+P12684,1,FBW ID
+P2629,1,BBFC rating
+P2684,1,Kijkwijzer rating
+P12879,1,Filmová databáze film ID
+P13028,1,Norwegian Media Authority's film rating ID
+P5327,1,fernsehserien.de ID
+P827,1,BBC programme ID
+P7402,2,Turkish Football Federation stadium ID
+P6881,7,Rugby League Project ID (general)
+P2031,2,work period (start)
+P8039,5,Commission to Preserve National Monuments of Bosnia and Herzegovina ID
+P13047,1,leased to
+P1866,4,Catholic Hierarchy diocese ID
+P807,2,separated from
+P2124,4,member count
+P8389,4,GCatholic diocese ID
+P822,3,mascot
+P7856,1,Salzburg Museums ID
+P3793,3,IPv6 routing prefix
+P13561,1,SCImago Institutions Rankings ID
+P9572,2,PeakVisor park ID
+P12117,1,Illinois State Parks ID
+P5203,4,topographic map
+P9381,1,Enslaved.org place ID
+P8402,1,open data portal
+P3295,1,code
+P6081,3,RIA Novosti reference
+P7046,1,HOV-ID
+P6405,2,Smarthistory ID
+P2094,1,competition class
+P9466,7,Gyldendals Teaterleksikon ID
+P8144,2,Ternopil Encyclopedia ID
+P3633,2,British Museum place ID
+P122,2,basic form of government
+P1679,2,Art UK artwork ID
+P7309,3,has climbing route
+P3009,4,Conservatoire du littoral ID
+P2765,2,blue-style.com ID
+P12944,4,Madain Project ID
+P2076,2,temperature
+P532,3,port of registry
+P972,3,catalog
+P9171,1,RILM ID
+P790,2,approved by
+P9223,2,Provenio UUID
+P9447,1,Olympedia affiliations ID
+P1464,6,category for people born here
+P1792,5,category of associated people
+P356,1,DOI
+P10875,2,Kazakhstan.travel tourist spot ID
+P12565,2,image of construction
+P9261,2,Oklahoma's NRHP ID
+P9875,15,Fondation du patrimoine ID
+P4358,1,Dutch lost building register ID
+P7140,7,München Wiki article ID
+P7400,3,LibraryThing author ID
+P12088,1,Open Library publisher ID
+P11804,2,Springs and Fountains of Andalucía ID
+P6016,5,Tennessee Encyclopedia ID
+P1771,2,Integrated Postsecondary Education Data System ID
+P2643,2,Carnegie Classification of Institutions of Higher Education
+P4440,1,Biblioteca Nacional de México ID
+P11326,2,impressum URL
+P5827,15,National Trust for Historic Preservation ID
+P1028,6,donated by
+P5633,3,Amphi-Theatrum ID
+P8576,3,Hrvatska tehnička enciklopedija ID
+P6744,2,FragDenStaat public body ID
+P10865,3,WW2 Thesaurus Camp List ID
+P2538,1,Nationalmuseum Sweden ID
+P11601,3,beniculturali.it place ID
+P8617,2,Historic Montana ID
+P1751,1,Art UK collection ID
+P9074,4,Kōtuia ID
+P374,1,INSEE municipality code
+P1313,2,office held by head of government
+P163,2,flag
+P11091,1,Scottish Buildings at Risk ID
+P9434,6,Proveana ID
+P13432,1,Comprehensive Database of Cultural Heritage in Japan site ID
+P7831,2,NMVW ID
+P2333,4,Norwegian organisation number
+P6589,2,endowment
+P2137,2,total equity
+P2959,5,permanent duplicated item
+P13407,1,Hiking Note mountain identifier
+P1383,1,contains settlement
+P7352,1,GENUKI ID
+P4900,2,broader concept
+P1549,2,demonym
+P898,3,IPA transcription
+P3014,1,laws applied
+P3714,3,Recreation.gov point of interest ID
+P9281,1,Encyclopedia of Greater Philadelphia ID
+P9736,5,MANTO ID
+P2894,1,day of week
+P6219,1,TASS reference ID
+P190,3,twinned administrative body
+P12277,1,Enciclopedia di Roma street ID
+P4227,3,Indonesian Small Islands Directory ID
+P11163,3,island code of Indonesia
+P10377,1,Irish Registered Charity Number (RCN)
+P10378,1,CHY Number
+P9679,1,Companies Registration Office (Ireland) Registration Number
+P2327,1,ProCyclingStats race ID
+P1923,1,participating team
+P1346,2,winner
+P2321,1,general classification of race participants
+P1132,2,number of participants
+P3157,1,event distance
+P13447,1,FirstCycling race ID
+P2125,3,revised Hepburn romanization
+P2440,1,transliteration or transcription
+P6818,1,calendar feed URL
+P516,2,powered by
+P2317,7,call sign
+P2622,5,Companies House company ID
+P4389,1,Science Museum people ID
+P10834,1,BVMC organization ID
+P4903,8,New Georgia Encyclopedia ID
+P10106,4,Sceneweb organization ID
+P1695,2,NLP ID
+P4986,5,Routard.com place ID
+P9342,2,Bavarian Monument Map object ID (ground monument)
+P4388,2,Mappy place ID
+P12254,1,turismoroma.it place ID
+P7837,1,Nederlands Fotomuseum photographer ID
+P9318,1,Ávvir topic ID
+P9371,2,FranceArchives agent ID
+P7627,3,Artsdata.ca ID
+P1893,2,Open Plaques plaque ID
+P8194,1,hardiness zone
+P1955,3,Discogs label ID
+P11600,2,Rate Your Music venue ID
+P10504,1,Discover Moscow ID
+P11013,1,Cultural Property in Liechtenstein ID
+P13079,1,eHLFL ID
+P9660,2,not found in
+P10426,3,tiket.com hotel ID
+P10547,3,Kayak hotel ID
+P8745,2,check-in time
+P8746,2,check-out time
+P10427,2,PegiPegi Hotel ID
+P10862,9,Komoot ID
+P7006,2,BIC of the Canary Islands ID
+P9122,1,SportsLogos.net team ID
+P8317,2,Philadelphia Museum of Art entity ID
+P1894,2,Danish urban area code
+P1311,12,lostbridges.org ID
+P931,3,place served by transport hub
+P2786,3,aerodrome reference point
+P4701,2,Google Arts & Culture asset ID
+P7457,2,creator's signature
+P9061,1,National Museum in Warsaw artwork ID
+P3555,3,World Guide to Covered Bridges ID
+P5998,1,distributary
+P6916,1,Heritage Gazetteer of Cyprus
+P1220,2,Internet Broadway Database person ID
+P3221,3,New York Times topic ID
+P5719,1,National Medal of Arts winner ID
+P12584,1,Theatrical Index company ID
+P7688,1,Mississippi Encyclopedia ID
+P4573,2,Merchant Category Code
+P3607,4,Booking.com hotel ID
+P8411,2,set in environment
+P12582,2,Oxford Reference overview ID
+P9050,5,ICCD site ID
+P4689,2,EELIS object register code
+P1752,1,scale
+P5353,1,school district
+P2353,1,statistical unit used
+P6008,1,Agoda hotel ID
+P5122,1,Ontario public library ID
+P6618,3,Federal-State Cooperative System ID
+P2402,4,total expenditure
+P9527,3,Historic Hawai‘i Foundation place ID
+P1671,1,route number
+P7241,1,SCTrails trail ID
+P175,1,performer
+P7272,4,Hiking Project site ID
+P2198,2,average gradient
+P10486,1,Bavarian Monument Map Object-ID (building ensemble)
+P3265,1,Myspace ID
+P11014,1,Belarus in persons and events ID
+P13081,6,DDB institution ID
+P8424,4,OpenHistoricalMap relation ID
+P11483,2,Anadolu Agency infographic ID
+P6751,2,Heritage Gazetteer of Libya ID
+P10075,4,CREPČ institution ID
+P7037,4,COURAGE ID
+P3113,1,does not have part
+P9735,5,Città e Cattedrali ID
+P3040,3,SoundCloud ID
+P11196,2,Baidu Tieba name
+P2905,2,RateBeer brewery ID
+P722,6,UIC station code
+P6265,4,Mindat locality ID
+P3211,1,Heritage Lighthouse of Canada ID
+P6723,2,BlackPast.org ID
+P1615,1,CLARA-ID
+P1932,1,object named as
+P7227,7,DIBAVOD ID
+P886,2,Lexicon istoric retic ID
+P4143,1,Finnish List of Lights ID
+P360,2,is a list of
+P12026,1,SEVIS school ID
+P4201,2,PagesJaunes ID
+P1953,3,Discogs artist ID
+P1282,1,OpenStreetMap tag or key
+P10397,1,SBN place ID
+P9884,1,Online Begraafplaatsen cemetery ID
+P5531,1,Central Index Key
+P2360,1,intended public
+P8324,4,funder
+P2496,1,Latvian toponymic names database ID
+P5163,2,Odnoklassniki ID
+P8669,1,Encyclopaedia Beliana ID
+P5069,1,service life
+P13221,1,SBOID
+P13030,1,Münzkabinett ID
+P7858,2,Upper Austria Museum ID
+P8562,2,JSTOR publisher ID
+P7403,1,Publons publisher ID
+P3234,1,Code List for Cultural Heritage Organizations
+P8838,2,LibraryThing venue ID
+P2963,2,Goodreads author ID
+P7116,1,Hiking Project trail ID
+P12596,2,museum-digital tag ID
+P1245,2,OmegaWiki Defined Meaning
+P9292,2,Encyclopédie du patrimoine culturel de l'Amérique française ID (French)
+P1557,1,manifestation of
+P8448,3,Benerail station ID
+P4014,1,Australian Statistical Geography 2011 ID
+P3770,4,crdb peak ID
+P8053,1,Latvian unified registration number
+P12361,2,Bluesky handle
+P8475,2,IVS ID
+P8238,3,Bibliography of the History of Slovakia ID
+P10198,3,Austrian Street ID
+P4037,4,South Australian Heritage Register Database ID
+P7686,1,Encyclopedia of the Great Plains ID
+P6842,2,Campendium ID
+P1465,3,category for people who died here
+P9279,1,Egapro gender equality index
+P10680,1,franchisor
+P4279,2,Czech hydrological order number
+P7417,1,image of back side
+P988,1,Philippine Standard Geographic Code
+P1879,1,income classification (Philippines)
+P2564,1,Köppen climate classification
+P8843,1,poverty incidence
+P3087,1,fiscal/tax revenue
+P2138,1,total liabilities
+P1831,1,electorate
+P4558,1,SNCZI-IPE dam ID
+P7506,2,Naver Encyclopedia ID
+P9828,1,Fontaines de France ID
+P9886,3,TermCymru ID
+P9070,1,Internet Encyclopedia of Ukraine ID
+P3396,1,French Catholic Church structure ID
+P8944,1,Archivio dei possessori ID
+P9035,1,Muck Rack media outlet ID
+P1408,2,licensed to broadcast to
+P6413,1,JORFSearch organization ID
+P8499,1,WISAARD resource ID
+P7369,1,National Library of Chile ID
+P3307,1,Galiciana authority ID
+P13494,2,Captain Coaster park ID
+P9346,1,France 24 topic ID (French)
+P4582,1,Kulturelles Erbe Köln object ID
+P946,1,ISIN
+P6747,1,Recreation.gov campground ID
+P5768,1,Osservatorio culturale del Cantone Ticino ID
+P8387,1,Foreign war churchyards in Norway ID
+P6795,1,Unified Social Credit ID
+P10442,1,hostelworld hostel ID
+P824,1,Meteoritical Bulletin Database ID
+P8181,1,SNCF Station ID
+P12282,1,Deutsche Bahn station number
+P12393,1,IFOPT stop ID
+P3579,5,Weibo user ID
+P12038,1,REDnote profile
+P7650,2,WeChat ID
+P6291,1,advertises
+P9082,1,Academic Encyclopedia of Czech History ID
+P13037,1,beniabbandonati (detailed sheet) ID
+P8113,1,COTREX trail ID
+P8512,2,size comparison diagram
+P8167,2,WhatDoTheyKnow organisation ID
+P3611,1,Borden Code
+P1425,1,ecoregion (WWF)
+P5604,1,archINFORM keyword ID
+P6363,2,WordLift URL
+P3943,3,Tumblr username
+P2588,2,administrative code of Indonesia
+P1588,2,Statistics Indonesia area code
+P13425,1,KnowWhereGraph entity ID
+P11618,1,SFMTA ID
+P7039,2,National Library of Iceland ID
+P5761,2,SAC ID
+P3553,3,Zhihu topic ID
+P2865,1,band number
+P3603,1,Minneapolis Institute of Art constituent ID
+P1977,1,Les Archives du spectacle person ID
+P6668,1,artcena.fr ID
+P8590,1,Jewish Encyclopedia ID
+P4029,2,Latvian Protected Nature Territory ID
+P7076,1,Zaragoza public art ID
+P2151,2,focal length
+P4597,1,FAPESP institution ID
+P13096,1,Yandex Maps organization ID
+P10730,2,Data Commons ID
+P12305,1,turismo.marche.it place ID
+P11447,1,Tabelog restaurant ID
+P6573,1,Klexikon article ID
+P1890,1,CCAB ID
+P3418,1,Google Play Store app ID
+P2517,1,category for recipients of this award
+P10221,1,UNESCO ICH ID
+P3419,1,Basic Unit of Settlement code (Czech)
+P8048,1,Women of Scotland memorial ID
+P9589,1,Muziekencyclopedie ID
+P10244,1,NT Place Names Register ID
+P3376,2,enterprise number (Belgium)
+P9892,2,ICCD ID - Santuari Cristiani
+P6214,2,Jewish Museum Berlin person ID
+P8322,1,cadastral municipality ID in Austria
+P6364,1,official color
+P11085,1,Three Decks ship ID
+P6500,1,non-free artwork image URL
+P9175,1,Centre-Val de Loire Inventory ID
+P12163,1,IDVT
+P4156,2,Czech Registration ID (IČO)
+P8987,2,ISDS ID
+P8218,1,Archaeology in Greece Online place ID
+P8492,1,Tree of Public Interest ID
+P7584,1,age estimated by a dating method
+P9883,3,created for
+P9049,1,ICCD agent ID
+P5249,1,sports competition competed at
+P10467,1,naturkartan.se ID
+P13142,1,SGES monument ID
+P521,2,scheduled service destination
+P1049,1,worshipped by
+P3984,2,subreddit
+P2813,3,house publication
+P1217,2,Internet Broadway Database venue ID
+P12272,1,Monasticon Hibernicum database ID
+P5141,1,coastline
+P6259,1,epoch
+P4204,1,The Times of India topic ID
+P8399,1,Unique Property Reference Number
+P6281,1,IPPDH ID
+P2910,1,icon
+P13421,1,LIBRIS library ID
+P6867,1,Gamepedia wiki ID
+P10772,1,Lithuanian company code
+P9778,2,Looted Cultural Assets Database ID
+P4228,1,Encyclopedia of Australian Science ID
+P568,1,overlies
+P567,1,underlies
+P6202,1,Geolex ID
+P7729,1,GUI number
+P2284,1,price
+P4131,2,annual energy output
+P13300,2,New York Post topic ID
+P1010,2,Iran statistics ID
+P5651,1,Expedia hotel ID
+P8868,1,AAA hotel ID
+P3296,1,DRÚSOP ID
+P937,1,work location
+P11525,1,PR TIMES company ID
+P11589,2,Fallout Wiki ID
+P2815,1,ESR station code
+P2627,1,ISO 9362 SWIFT/BIC code
+P6963,1,BaFin Institute ID
+P6619,1,XING company ID
+P10271,1,Engineer's Line Reference
+P8972,1,small logo or icon
+P8816,1,Dzen ID
+P5704,2,Tasmanian Heritage Register ID
+P6144,1,ortsnamen.ch ID
+P3209,1,Heritage Railway Station of Canada ID
+P6477,1,does not have characteristic
+P10653,1,VIA Rail Canada station code
+P1262,1,RAÄ number
+P7388,2,Great Encyclopedia of Navarre ID
+P7271,1,Hiking Project area ID
+P3993,1,Vitaskrá ID
+P5882,2,Muziekweb performer ID
+P11625,1,Spotify user ID
+P9078,1,Discord invite ID
+P6621,1,Le Figaro tag ID
+P13262,1,location code
+P13376,1,Captain Coaster coaster ID
+P9092,2,Art in the Christian Tradition ID
+P3707,2,Gridabase glacier ID
+P6148,1,GLAMOS glacier ID
+P13546,1,The Concise Oxford Dictionary of Archaeology entry ID
+P4357,1,Musikverket person ID
+P10805,1,Museum of Gothenburg object ID
+P3635,1,Peakbagger area ID
+P2740,1,ResearchGate institute ID
+P11215,2,OVO ID
+P4334,1,Heritage Conservation District of Ontario ID
+P3840,1,slope rating
+P3530,1,par
+P3002,1,Untappd brewery ID
+P2904,1,Beer Advocate brewery ID
+P12288,1,Cathopedia article ID
+P3498,1,ZNIEFF ID
+P3861,1,App Store app ID
+P5260,1,App Store developer ID
+P10152,1,Rutube channel ID
+P8142,2,motorsportstats.com venue ID
+P5901,2,official number of town quarter
+P21,1,sex or gender
+P5800,1,narrative role
+P6327,1,Goodreads character ID
+P9071,1,character type
+P1887,1,vice-county
+P3758,1,DOCOMOMO Ibérico ID
+P4206,1,FOIH person ID
+P12046,1,ADVN ID
+P4239,1,vocalized name
+P2745,1,Dictionary of New Zealand Biography ID
+P37,1,official language
+P474,1,telephone country code
+P38,1,currency
+P85,1,anthem
+P35,1,head of state
+P1350,1,number of matches played/races/starts
+P9369,1,Fortalezas.org ID
+P2610,2,thickness
+P12864,1,RGALI organization ID
+P9734,1,Treccani's Enciclopedia Dantesca ID
+P13027,1,Grand Est inventory ID
+P3174,2,art director
+P371,2,presenter
+P449,1,original broadcaster
+P3301,1,broadcast by
+P6423,1,MusicBrainz event ID
+P10672,1,raw material processed
+P12402,1,Myths on Maps ID
+P9519,1,Digital Atlas of Idaho URL
+P7690,1,South Carolina Encyclopedia ID
+P7383,1,name in hiero markup
+P8199,1,Anagrafe Istituti Culturali Ecclesiastici ID
+P8200,1,BeWeb cultural institution ID
+P9255,2,Resident Advisor club ID
+P8714,1,GADM ID
+P3074,3,Grace's Guide ID
+P8931,1,"Encyklopedie mostů v Čechách, na Moravě a ve Slezsku ID"
+P8377,1,Encyclopedia Tatarica (ru) Online ID
+P8373,1,Encyclopedia Tatarica (tt) Online ID
+P570,1,date of death
+P5757,1,DAV hut ID
+P10311,1,official jobs URL
+P11268,1,press information URL
+P9699,1,FOIH themes ID
+P737,1,influenced by
+P1877,1,after a work by
+P4641,2,Welsh Chapels ID
+P5866,1,LakeNet ID
+P5890,1,Preferred Hotels & Resorts hotel ID
+P13119,1,Taiwan Railways (TR) station number
+P8698,1,Turkey's Culture Portal ID
+P3003,1,zanikleobce.cz abandoned objects ID
+P5010,1,Territographie ID
+P772,2,INE code
+P9201,1,Norwegian State Administration Database ID
+P1548,1,maximum Strahler number
+P4184,2,slope
+P5259,1,Swedish Gravestone ID
+P8400,1,House Divided ID
+P11923,1,IbsenStage ID
+P12431,1,X place ID
+P13204,1,Wellcome Collection concept ID
+P10436,1,Drammen city encyclopedia ID
+P7775,1,RationalWiki ID
+P13149,1,Phish.net venue ID
+P11388,1,Hilton Hotel ID
+P434,1,MusicBrainz artist ID
+P11961,1,Google Scholar organization ID
+P248,1,stated in
+P13600,1,‎OberpfalzWiki article ID
+P12276,1,Enciclopedia di Roma monument ID
+P4808,1,Royal Academy new identifier
+P10919,1,AEDA geographic keyword ID
+P13364,1,Wikishire article ID
+P3437,1,carries passengers or cargo
+P13427,1,Ohio University ArchivesSpace agent ID
+P9449,1,ANPI place numeric ID
+P4421,1,Sportbox.ru ID
+P7121,1,Taiwan school code
+P2144,2,frequency
+P2120,1,radius
+P13397,1,GitLab topic ID
+P7531,1,MEA Indian Mission ID
+P1542,1,has effect
+P1976,1,INEGI locality ID
+P3338,1,Encyclopedia of Surfing ID
+P2978,1,wheel arrangement
+P1100,1,number of cylinders
+P2598,1,serial number
+P2802,1,fleet or registration number
+P4694,1,Arquivo Arq ID
+P1854,1,Kyiv street code
+P3220,2,KvK company ID
+P7704,2,Europeana entity
+P11982,1,Nurnet ID
+P5223,1,Information Center for Israeli Art artwork ID
+P8613,1,Regesta Ecclesiastica Salisburgensia ID
+P1740,1,category for films shot at this location
+P8069,1,ToposText person ID
+P4746,1,Elhuyar ZTH ID
+P9616,1,Eionet bathing Water ID
+P1848,1,protected areas INPN Code
+P8796,1,Film w prasie polskiej press collection ID
