@@ -6,8 +6,10 @@
 ## Info
 The most common wikidata properties are in data/pid_sorted.csv
 
-### Most common wikidata properties based on a subset of 17500
+###
 
 ![alt text](./img/output.png)
 
 some properties are not relevant 
+
+some item_ids are missing because of some errors
