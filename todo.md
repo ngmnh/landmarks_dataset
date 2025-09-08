@@ -8,14 +8,14 @@
   - Prefer already extracted names if available in the dataset
 - [X] Work with German landmarks subset  
   - ✅ Select a feasible subset of German sights  
-- [ ] ⭕ Collect statistics on missing values in existing columns (Instance of, Natural, Human-made)  
+- [X] ✅ Collect statistics on missing values in existing columns (Instance of, Natural, Human-made)  
   - Imputation comes later  
   - Current focus: data availability (where missing, by category, etc.)
 - [X] Generate statistics of Wiki-available columns for German landmarks subset  
   - ✅ Create dictionary of column name → number of landmarks with that column  
   - 🔄 (upd: we need to do this later and per instanceof) Do this for **whole dataset** and by categories (natural vs. human-made) in a single run  
   - ✅Output can be plots or CSV with numbers
-- [ ] ⭕ Check how to access original landmark page and table on Wikipedia  
+- [X] Check how to access original landmark page and table on Wikipedia  
   - Tables there might be more concise
 - [X] Investigate Wiki columns of interest:  
   - Native Label/Name  
@@ -25,25 +25,37 @@
   - (Explore availability of additional useful columns)
      
 # Septempber 1, 2025
-- [ ] For which landmarks the name is not available?
+- [X] For which landmarks the name is not available? (Some landmarks can not get the page, deleted page and so on. We can try cia API)
 - [ ] Not all landmarks have "Instance of" from metadata - check comparability with Wikidata/Wikimedia/Wikipedia/metadata of the original dataset?  
-  - [ ] Can we union if there are multiple "Instance of" values?
-  - [ ] What are the differences between different sources in columns and in data?
-  - [ ] Can we use one of Wikidata/Wikimedia/Wikipedia or all three have different information/subsets? Can we use this for error generation (e.g., enforce same style, then highlight mismatches)?
+  - [X] Can we union if there are multiple "Instance of" values?
+  - [X] What are the differences between different sources in columns and in data?
+  - [X] 🔄 Can we use one of Wikidata/Wikimedia/Wikipedia or all three have different information/subsets? Can we use this for error generation (e.g., enforce same style, then highlight mismatches)?
   - [ ] Compare also on the "Instance of" level of both dataset and Wikidata. Ensure that you evaluate on a subset that contains most of the unique values, e.g., parks, mountains, castles, and so on.
-- [ ] Check if every sight has an infobox in **Wikipedia**  
+- [X] Check if every sight has an infobox in **Wikipedia**  (86K/108K English landmarks)
   - So far, Wikidata seems to have more fields
-- [ ] Compare Wikipedia, Wikidata, and Wikimedia for discrepancies, errors, and field differences
+- [X] Compare Wikipedia, Wikidata, and Wikimedia for discrepancies, errors, and field differences
 - [ ] Use differences between Wikidata and Wikipedia as a potential source of errors
-  - [ ] Extract and show differences for a subset
+  - [X] 🔄 Extract and show differences for a subset (Did for architectual style, use later for errors)
   - [ ] Experiment with certain fields to test feasibility
-- [ ] Query Wikipedia and collect statistics on fields and infobox presence for different "Instance of" categories, e.g., for a representative German sights subset
-- [ ] Visualize statistics on subcategories
+- [X] Query Wikipedia and collect statistics on fields and infobox presence for different "Instance of" categories, e.g., for a representative German sights subset
+  - [ ] 🔄 Try for more
 - [ ] ❓🔴 Extract location and neighboring cities from the Wikipedia coordinates field
   - [ ] Could later be used for location error introduction
 
 
-
+# Septempber 1, 2025
+- [ ] Can we extract non-English tables if available in non-English. How difficult is it engineering-wise?
+  - [ ] ❓(Olga) Should we translate everything into English?
+- [ ] Merge (use both) Wikipedia and Wikidata to extract information
+  - [ ] Find which columns of Wikipedia and Wikidata can be combined together, see statistics.
+  - [ ] Build correspondace and try to extract unified information.
+- [ ] Try to get landmarks withput item_id via API
+- [ ] ❓How many German landmarks will be made to the dataset? 12K? 19317 have Wikidata page.
+- [ ] Impute supercategory and fix via Wikipedia and Wikidata. Compare to actual supercategory.
+  - [ ] ❓Use `supercategory` and `value` (Wikidata) for errors. Similarity can be used to detect `Monument in Poland` vs `Monument of Poland`.
+- [ ] Impute `human_made_or_natural` column
+- [ ] Decide on sub-datasets "topics" and which columns for which sub-dataset (natural, archeology, buildings, and so on)
+- [ ] Visualize statistics on subcategories (build a full instance_of from all sources, then calculate unique value in the full and German subset, aka German has 20 parks and full has 50 parks). 
 
 
 
