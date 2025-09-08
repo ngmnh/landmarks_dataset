@@ -43,7 +43,7 @@
   - [ ] Could later be used for location error introduction
 
 
-# Septempber 1, 2025
+# Septempber 8, 2025
 - [ ] Can we extract non-English tables if available in non-English. How difficult is it engineering-wise?
   - [ ] ❓(Olga) Should we translate everything into English?
 - [ ] Merge (use both) Wikipedia and Wikidata to extract information
