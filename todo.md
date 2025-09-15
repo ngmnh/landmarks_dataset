@@ -24,7 +24,7 @@
   - Architectural style  
   - (Explore availability of additional useful columns)
      
-# Septempber 1, 2025
+# September 1, 2025
 - [X] For which landmarks the name is not available? (Some landmarks can not get the page, deleted page and so on. We can try cia API)
 - [ ] Not all landmarks have "Instance of" from metadata - check comparability with Wikidata/Wikimedia/Wikipedia/metadata of the original dataset?  
   - [X] Can we union if there are multiple "Instance of" values?
@@ -38,28 +38,38 @@
   - [X] 🔄 Extract and show differences for a subset (Did for architectual style, use later for errors)
   - [ ] Experiment with certain fields to test feasibility
 - [X] Query Wikipedia and collect statistics on fields and infobox presence for different "Instance of" categories, e.g., for a representative German sights subset
-  - [ ] 🔄 Try for more
+  - [X] 🔄 Try for more
 - [ ] ❓🔴 Extract location and neighboring cities from the Wikipedia coordinates field
   - [ ] Could later be used for location error introduction
 
 
-# Septempber 8, 2025
-- [ ] Can we extract non-English tables if available in non-English. How difficult is it engineering-wise?
+# September 8, 2025
+- [X] Can we extract non-English tables if available in non-English. How difficult is it engineering-wise?
   - [ ] ❓(Olga) Should we translate everything into English?
 - [ ] Merge (use both) Wikipedia and Wikidata to extract information
-  - [ ] Find which columns of Wikipedia and Wikidata can be combined together, see statistics.
+  - [X] Find which columns of Wikipedia and Wikidata can be combined together, see statistics.
   - [ ] Build correspondace and try to extract unified information.
-- [ ] Try to get landmarks withput item_id via API
+- [X] Try to get landmarks withput item_id via API
 - [ ] ❓How many German landmarks will be made to the dataset? 12K? 19317 have Wikidata page.
 - [ ] Impute supercategory and fix via Wikipedia and Wikidata. Compare to actual supercategory.
   - [ ] ❓Use `supercategory` and `value` (Wikidata) for errors. Similarity can be used to detect `Monument in Poland` vs `Monument of Poland`.
 - [ ] Impute `human_made_or_natural` column
-- [ ] Decide on sub-datasets "topics" and which columns for which sub-dataset (natural, archeology, buildings, and so on)
+- [X] Decide on sub-datasets "topics" and which columns for which sub-dataset (natural, archeology, buildings, and so on)
 - [ ] Visualize statistics on subcategories (build a full instance_of from all sources, then calculate unique value in the full and German subset, aka German has 20 parks and full has 50 parks). 
 
 
+# September 15, 2025
+- [ ] Design which columns will be in both subsets, human-made and natural
+- [ ] Extract if available
 
 
+
+
+
+
+
+
+ 
 
 # Symbols meaning
 - ⭕ Task not started  
