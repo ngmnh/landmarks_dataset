@@ -65,23 +65,32 @@ Wikipedia information is taken from the infoboxes(tables) which have templates, 
 - german_landmarks_natural_made.csv
 - missing_human_natural_supercategories.csv
     - supercategories which do not have a natural_or_human_made value
+- german_landmarks_common.csv
+    - only rows where wikidata and wikipedia/supercategory columns are the same 
 
 ## Statistics
-- German subset landmarks (wikidata/wikipedia): 19317/3349
-    - human_made: 9111
-    - natural: 3307
+- German subset landmarks (wikidata | wikipedia): 19221 | 5403
+    - human_made: 9095 | 2199
+    - natural: 3256 | 1399
     - missing 
 
 
-Possible amount of categories (possible, might not be usefull)
-| Category    | Wikidata_human_made | Wikidata_natural | Wikipedia_human_made| Wikidata_natural_made|
-|---|---|---|---|---|
+Possible amount of categories (possible, might not be useful)
+| Category    | Wikidata_human_made | Wikidata_natural | Wikipedia_human_made | Wikidata_natural_made |
+| -- | -- | --| -- | -- | 
+| all landmarks | 9095 | 3256 | 2199 | 1399 |
 | country   | ...   |  ...  | ... | ... |
-| instance_of     | 9108   | 3433   | 485 | 142 |
-| located     | 8835    | 3152   | 956 | 828 |
+| instance_of     | 9089   | 3251   | 481  | 132 |
+| located     | 8821    | 3152   | 954 | 828 |
+| named | 2770 | 587 | 62 | 0 | 
 | inception    | 2897   | 955   | 615 | 50 |
+| elevation  | 278 | 1425 | 174 | 694 | 
+| height | 519 |  7  | 178 | 694 | 
+| area| 159 | 1425 | 56 | 292 | 
 | ... | ... | ... | ... | ... | 
 
+- based on the natural or human made split and the labels for each
+- some landmarks do not have a natural_or_human_made value yet
 - not much wikipedia information
 - German Wikipedia has less Infoboxes than English Wikipedia for German landmarks
 
