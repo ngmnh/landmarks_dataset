@@ -68,9 +68,10 @@
 
 # September 15, 2025
 - [ ] Extract architectural style for human-made
-- [ ] English landmarks
+- [ ] English landmarks + statistics
 - [ ] LLM-code with `litellm` to extract missing features (we might try ollama, gpt, gemini)
-- [ ] Matches based in Jaccaed similarity, Levenstein distance, cosine similarity
+- [ ] Full matches based in Jaccaed similarity, Levenstein distance, cosine similarity
+- [ ] Start thinking how to introduce errors
 
 
 
