@@ -1,5 +1,8 @@
 ### To-Do List
 
+# Start (official) 29.09.2025
+# Deadline 16.02.2026
+
 # August 25, 2025
 
 - [X] Set up a private GitHub repository and invite @OlgaOvcharenko
@@ -59,8 +62,16 @@
 
 
 # September 15, 2025
-- [ ] Design which columns will be in both subsets, human-made and natural
-- [ ] Extract if available
+- [X] Design which columns will be in both subsets, human-made and natural
+- [X] Extract if available
+
+
+# September 15, 2025
+- [ ] Extract architectural style for human-made
+- [ ] English landmarks
+- [ ] LLM-code with `litellm` to extract missing features (we might try ollama, gpt, gemini)
+- [ ] Matches based in Jaccaed similarity, Levenstein distance, cosine similarity
+
 
 
 
