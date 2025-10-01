@@ -2,6 +2,8 @@
 ### landmarks dataset
 based on the [Google Landmarks Dataset v2](https://github.com/cvdfoundation/google-landmark)
 
+[link to the datasets:](https://tubcloud.tu-berlin.de/s/bRrDPAtc6PMiKmP)
+
 ## Columns
 (name (wikidata id)) 
 
