@@ -2,8 +2,24 @@
 ### landmarks dataset
 based on the [Google Landmarks Dataset v2](https://github.com/cvdfoundation/google-landmark)
 
-[link to the datasets:](https://tubcloud.tu-berlin.de/s/bRrDPAtc6PMiKmP)
+The csv-files are here
+[link to the csvs:](https://tubcloud.tu-berlin.de/s/bRrDPAtc6PMiKmP)
 
+- wikidata_allProperties: all the wikidata properties and their values
+- wikidata_instanceOf: all the wikidata instances of values of the landmarks
+- wikidata_full: the wikidata table with landmark_id, item_id, supercategory...
+- wikipedia_full: the wikipedia table with the properties and values on the wikipages
+- uk_landmarks_cleaned: a cleaner version of uk_landmarks
+    - height, elevation values converted to m
+    - area values converted to km2
+    - string values to lower
+- uk/german_landmarks
+    - all the uk/german landmarks with their respective properties and values, like written in the wikipages (different units...)
+- dir:labels
+    - labels for the wikidata ids of the property
+- natural_human_filled_{...}:
+    - missing_natural_or_human_made filled by gemma3:4b and gemini-2.5-pro
+    
 ## Columns
 (name (wikidata id)) 
 
