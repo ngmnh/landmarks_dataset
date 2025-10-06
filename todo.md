@@ -76,7 +76,7 @@
 # October 6, 2025
 - [ ] English landmarks + statistics
 - [ ] LLM dictionaries to clean up all columns
-- [ ] Full matches based e.g. cosine similarity with word2vec embeddings to comapre different data sources (and within the the column but later)
+- [ ] Full matches based e.g. cosine similarity with word2vec embeddings to compare different data sources (and within the the column but later)
 
 
 
