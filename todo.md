@@ -67,13 +67,16 @@
 
 
 # September 15, 2025
-- [ ] Extract architectural style for human-made
+- [X] Extract architectural style for human-made
 - [ ] English landmarks + statistics
 - [ ] LLM-code with `litellm` to extract missing features (we might try ollama, gpt, gemini)
-- [ ] Full matches based in Jaccaed similarity, Levenstein distance, cosine similarity
+- [ ] Full matches based on Jaccard similarity, Levenstein distance, cosine similarity
 - [ ] Start thinking how to introduce errors
 
-
+# October 6, 2025
+- [ ] English landmarks + statistics
+- [ ] LLM dictionaries to clean up all columns
+- [ ] Full matches based e.g. cosine similarity with word2vec embeddings to comapre different data sources (and within the the column but later)
 
 
 
