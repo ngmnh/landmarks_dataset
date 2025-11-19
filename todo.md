@@ -82,14 +82,19 @@
 - [ ] Try to fill missing values where it makes sense and where you see can check that it does a good job (Olga should do it too)
 - [ ] Bring all columns to consistent format (church building, church buildingS)
 - [ ] Goal is to have 6 files that can be merged with himan-made and natural landmarks. Files should contain only necessary columns.
-- [ ] Try to evaluate what LLM does with embeddings + cosine similarity
-- [ ] Compare if embeddings + cosine similarity are doing similarly to you
+- [X] Try to evaluate what LLM does with embeddings + cosine similarity
+- [X] Compare if embeddings + cosine similarity are doing similarly to you
+
+# November 14, 2025
+- [ ] To remove words like style and bring to the same structure, check stemming, lemmatization, removal of stop words.
+- [ ] Use a full row and `litellm.batch_completion`. If one of two values is not available, do not ask LLM and out existing value.
+- [ ] Impute natural/human-made with AutoGluon
+- [ ] Share link to CSV file (maybe once you have reworked them)
 
 
-
-
-
- 
+ Errors:
+ - Wrong style
+ - Wrong system inch-cm or WP-WD differences for height
 
 # Symbols meaning
 - ⭕ Task not started  
