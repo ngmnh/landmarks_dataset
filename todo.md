@@ -91,6 +91,12 @@
 - [ ] Impute natural/human-made with AutoGluon
 - [ ] Share link to CSV file (maybe once you have reworked them)
 
+# November 21, 2025
+- [ ] Check for rows where new words were introduced
+- [ ] Try GPT 4.1, or 5mini that is smaller
+- [ ] Check country, located_at for semantic duplicates like USA, US, United States, United States of America, America.
+- [ ] Check instances with very big and very small (or even 0.0) area
+
 
  Errors:
  - Wrong style
