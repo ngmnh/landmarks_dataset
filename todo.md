@@ -96,6 +96,8 @@
 - [ ] Try GPT 4.1, or 5mini that is smaller
 - [ ] Check country, located_at for semantic duplicates like USA, US, United States, United States of America, America.
 - [ ] Check instances with very big and very small (or even 0.0) area
+- [ ] List of errors from your extraction experience
+- [ ] Play around with error
 
 
  Errors:
