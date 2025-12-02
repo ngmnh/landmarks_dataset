@@ -1,0 +1,7 @@
+-all_landmarks.csv: all landmarks included, also with a lot of nan values
+
+-max5missing.csv: subset of all_landmarks, max 5 columns np.nan out of ('instance_of', 'natural_or_human_made', 'country', 'located_in', 'architectural_style', 'named_after, 'inception', 'height_m', 'elevation_m', 'area_km2'), 5/10 therefore min. 50 percent.
+
+-{country}_{natural_or_human_made}_landmarks.csv: subset of all_landmarks, filtered after country and natural_or_human_made; not 5 missing filted.
+
+-max5missing_exploded.csv: a lot of cells have multiple values e.g. ('instance_of': 'chateau; style'). Exploded rows so each cell has max one value.
